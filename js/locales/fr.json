@@ -132,5 +132,10 @@
       "name": "Capitaine Pirate",
       "era": "Age d'Or de la Piraterie (XVIIe s.) · Caraibes"
     }
+  },
+  "help": {
+    "title": "Prolonger l’histoire",
+    "p1": "Les six scènes vont de l’Égypte ancienne à des époques plus tardives et vous font choisir à chaque fois entre deux rôles. Prenez ce qui vous intéresserait, pas ce qui paraît noble. D’autres choix peuvent mener à une autre fin.",
+    "p2": "Servez-vous du rôle obtenu comme d’un sujet d’écriture : donnez au personnage un nom, un souci et un ami, puis racontez en cinq lignes une journée ordinaire. En groupe, laissez d’abord les autres deviner vos choix."
   }
 }

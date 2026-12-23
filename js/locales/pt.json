@@ -132,5 +132,10 @@
       "name": "Capitao Pirata",
       "era": "Era de Ouro da Pirataria (sec. XVII) · Caribe"
     }
+  },
+  "help": {
+    "title": "Como aproveitar mais a história",
+    "p1": "As seis cenas vão do Egito Antigo a épocas posteriores, e em cada uma você escolhe entre dois papéis. Escolha o que acharia interessante fazer, não o que soa nobre. Outras escolhas podem levar a outro final.",
+    "p2": "Use o papel recebido como ideia de escrita: dê ao personagem um nome, uma preocupação e uma amizade, e conte um dia comum em cinco linhas. Em grupo, deixe os outros adivinharem suas escolhas antes."
   }
 }

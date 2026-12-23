@@ -132,5 +132,10 @@
       "name": "Korsan Kaptan",
       "era": "Korsanligin Altin Cagi (XVII. yy) · Karayipler"
     }
+  },
+  "help": {
+    "title": "Hikâyeden daha çok keyif almak",
+    "p1": "Altı sahne Eski Mısır’dan sonraki çağlara uzanır ve her birinde iki rolden birini seçersiniz. Kulağa soylu geleni değil, yapmayı ilginç bulduğunuzu seçin. Farklı seçimler farklı bir sona götürebilir.",
+    "p2": "Çıkan rolü bir yazı konusu yapın: karaktere bir ad, bir endişe ve bir arkadaş verin, sıradan bir gününü beş satırda anlatın. Kalabalıkta, önce başkaları seçimlerinizi tahmin etsin."
   }
 }

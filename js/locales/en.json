@@ -132,5 +132,10 @@
       "name": "Pirate Captain",
       "era": "Golden Age of Piracy (17th c.) · Caribbean Sea"
     }
+  },
+  "help": {
+    "title": "Making more of the story",
+    "p1": "The six scenes move from ancient Egypt to later eras, and each asks you to choose between two roles. Pick what you would find interesting to do, not what sounds noble. Different choices on a second run lead to a different ending.",
+    "p2": "Treat the role you receive as a writing prompt. Give the character a name, one worry and one friend, and write five lines about an ordinary day. It also works well as a party game: let others guess your choices first."
   }
 }

@@ -132,5 +132,10 @@
       "name": "Piratenkapitaen",
       "era": "Goldenes Zeitalter der Piraterie (17. Jh.) · Karibik"
     }
+  },
+  "help": {
+    "title": "So hast du mehr von der Geschichte",
+    "p1": "Die sechs Szenen führen vom alten Ägypten in spätere Zeiten, und jedes Mal wählst du eine von zwei Rollen. Nimm, was du gern tun würdest, nicht was edel klingt. Andere Entscheidungen können zu einem anderen Ende führen.",
+    "p2": "Nutze die Rolle als Schreibanlass: Gib der Figur einen Namen, eine Sorge und einen Freund und beschreibe in fünf Zeilen einen gewöhnlichen Tag. In der Runde können die anderen erst deine Wahl raten."
   }
 }
