@@ -69,11 +69,10 @@ class PastLifeJourney{
   async save(){
     if(!this.result)return;
     try{
-      const canvas=await this.drawCard(),blob=await new Promise(done=>canvas.toBlob(done,'image/png'));if(!blob)throw Error('image unavailable');
-      const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='past-life-story.png';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),10000);
-      trackPastLife('past_life_image_save');this.flash('save','result.saved','result.save');
+      const canvas=await this.drawCard(),downloaded=SaveShare.download(SaveShare.png(canvas),'past-life-story.png');
+      trackPastLife('past_life_image_save');if(downloaded)this.flash('save','result.saved','result.save');
     }catch(error){console.warn('Save failed:',error?.message||error);this.flash('save','result.saveFailed','result.save')}
   }
-  async share(){const lang=i18n.getCurrentLanguage(),url=`https://dopabrain.com/past-life/?lang=${lang}`;try{if(navigator.share)await navigator.share({title:i18n.t('app.shortTitle'),text:i18n.t('share.text'),url});else if(navigator.clipboard?.writeText)await navigator.clipboard.writeText(url);else throw Error('share unavailable');trackPastLife('past_life_share');this.flash('share','result.copied','result.share')}catch(error){if(error?.name!=='AbortError')console.warn('Share failed:',error?.message||error)}}
+  async share(){const lang=i18n.getCurrentLanguage(),url=`https://dopabrain.com/past-life/?lang=${lang}`;try{if(navigator.share)await navigator.share({title:i18n.t('app.shortTitle'),text:i18n.t('share.text'),url});else if(!await SaveShare.copy(url))return;trackPastLife('past_life_share');this.flash('share','result.copied','result.share')}catch(error){if(error?.name!=='AbortError')console.warn('Share failed:',error?.message||error)}}
 }
 window.addEventListener('DOMContentLoaded',async()=>{await i18n.init();window.pastLifeJourney=new PastLifeJourney();document.getElementById('app-loader')?.remove();if(typeof GameAds!=='undefined')GameAds.init();if('serviceWorker'in navigator)navigator.serviceWorker.register('/past-life/sw.js',{scope:'/past-life/'}).catch(()=>{})});
