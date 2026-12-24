@@ -46,8 +46,8 @@
   "eras": {
     "egypt": {
       "year": "MO 3000",
-      "title": "Antik Misir",
-      "scene": "Ay isigi buyuk tapinagin tas sutunlari arasinda suzuluyor. Firavun'un tac giyme toreni baslamak uzere. Binlerce goz size cevrilmis.",
+      "title": "Antik Mısır",
+      "scene": "Ay ışığı büyük tapınağın taş sütunları arasında süzülüyor. Firavun'un tac giyme töreni başlamak üzere. Binlerce göz size çevrilmiş.",
       "choiceAIcon": "🔥",
       "choiceA": "Rituale oncuuluk et",
       "choiceBIcon": "📜",
@@ -55,8 +55,8 @@
     },
     "medieval": {
       "year": "MS 1200",
-      "title": "Ortacag Avrupa",
-      "scene": "Sis kale duvarlarina yapisiyor. Uzaktan savas borazanlari caliyor, avluda guller acmis. Secim ani geldi.",
+      "title": "Ortaçağ Avrupa",
+      "scene": "Sis kale duvarlarına yapışıyor. Uzaktan savaş borazanları çalıyor, avluda güller açmış. Seçim anı geldi.",
       "choiceAIcon": "⚔️",
       "choiceA": "Kilici kaldır",
       "choiceBIcon": "🌿",
@@ -64,8 +64,8 @@
     },
     "renaissance": {
       "year": "MS 1500",
-      "title": "Ronesans",
-      "scene": "Floransa'daki atolye boya kokusuyla dolu. Pencereden kesif gemileri yeni kitalara yelken acmaya hazirlaniyor.",
+      "title": "Rönesans",
+      "scene": "Floransa'daki atölye boya kokusuyla dolu. Pencereden keşif gemileri yeni kıtalara yelken açmaya hazırlanıyor.",
       "choiceAIcon": "🎨",
       "choiceA": "Sanat yarat",
       "choiceBIcon": "💰",
@@ -73,21 +73,21 @@
     },
     "exploration": {
       "year": "MS 1700",
-      "title": "Kesifler Cagi",
-      "scene": "Limanda demirli geminin yelkenleri ruzgarda dalgalaniyor. Denizin otesinde bilinmeyen bir dunya bekliyor, gozlemevinde yeni bir takimyildiz kesfedilmis.",
+      "title": "Keşifler Çağı",
+      "scene": "Limanda demirli geminin yelkenleri rüzgarda dalgalanıyor. Denizin ötesinde bilinmeyen bir dünya bekliyor, gözlemevinde yeni bir takımyıldız keşfedilmiş.",
       "choiceAIcon": "⚓",
-      "choiceA": "Yelken ac",
+      "choiceA": "Yelken aç",
       "choiceBIcon": "⭐",
       "choiceB": "Yildizlari haritalandir"
     },
     "industrial": {
       "year": "MS 1850",
       "title": "Sanayi Devrimi",
-      "scene": "Buhar motorlari guruluyor ve fabrika bacalarindan duman yukseliyor. Bu sirada kirsal kesimde insanlar hala doganin iyilestirme gucune inaniyor.",
+      "scene": "Buhar motorları gürlüyor ve fabrika bacalarından duman yükseliyor. Bu sırada kırsal kesimde insanlar hâlâ doğanın iyileştirme gücüne inanıyor.",
       "choiceAIcon": "⚙️",
       "choiceA": "Makine yap",
       "choiceBIcon": "💚",
-      "choiceB": "Insanlari iyilestir"
+      "choiceB": "İnsanları iyileştir"
     },
     "modern": {
       "year": "MS 1920",
@@ -102,35 +102,35 @@
   "types": {
     "knight": {
       "name": "Sovalye Komutan",
-      "era": "Ortacag Avrupa (XII. yy) · Normandiya, Fransa"
+      "era": "Ortaçağ Avrupa (XII. yy) · Normandiya, Fransa"
     },
     "scholar": {
       "name": "Kraliyet Bilgini",
-      "era": "Antik Misir (MO XV. yy) · Teb"
+      "era": "Antik Mısır (MÖ XV. yy) · Teb"
     },
     "painter": {
-      "name": "Ronesans Ressami",
-      "era": "Ronesans (XV. yy) · Floransa, Italya"
+      "name": "Rönesans Ressamı",
+      "era": "Rönesans (XV. yy) · Floransa, İtalya"
     },
     "royal": {
       "name": "Bilge Hukumdar",
-      "era": "Bizans Imparatorlugu (VI. yy) · Konstantinopolis"
+      "era": "Bizans İmparatorluğu (VI. yy) · Konstantinopolis"
     },
     "explorer": {
-      "name": "Buyuk Kasif",
-      "era": "Kesifler Cagi (XVI. yy) · Lizbon, Portekiz"
+      "name": "Büyük Kaşif",
+      "era": "Keşifler Çağı (XVI. yy) · Lizbon, Portekiz"
     },
     "healer": {
       "name": "Orman Sifacisi",
-      "era": "Kelt Donemi (V. yy) · Irlanda/Iskocya"
+      "era": "Kelt Dönemi (V. yy) · İrlanda/İskoçya"
     },
     "oracle": {
       "name": "Tapinak Kahini",
-      "era": "Antik Yunanistan (MO V. yy) · Delphi"
+      "era": "Antik Yunanistan (MÖ V. yy) · Delphi"
     },
     "pirate": {
       "name": "Korsan Kaptan",
-      "era": "Korsanligin Altin Cagi (XVII. yy) · Karayipler"
+      "era": "Korsanlığın Altın Çağı (XVII. yy) · Karayipler"
     }
   },
   "help": {
