@@ -49,7 +49,7 @@
       "title": "Antik Mısır",
       "scene": "Ay ışığı büyük tapınağın taş sütunları arasında süzülüyor. Firavun'un tac giyme töreni başlamak üzere. Binlerce göz size çevrilmiş.",
       "choiceAIcon": "🔥",
-      "choiceA": "Rituale oncuuluk et",
+      "choiceA": "Ritüele öncülük et",
       "choiceBIcon": "📜",
       "choiceB": "Bilgiyi kaydet"
     },
@@ -60,7 +60,7 @@
       "choiceAIcon": "⚔️",
       "choiceA": "Kilici kaldır",
       "choiceBIcon": "🌿",
-      "choiceB": "Bahceyle ilgilen"
+      "choiceB": "Bahçeyle ilgilen"
     },
     "renaissance": {
       "year": "MS 1500",
@@ -78,7 +78,7 @@
       "choiceAIcon": "⚓",
       "choiceA": "Yelken aç",
       "choiceBIcon": "⭐",
-      "choiceB": "Yildizlari haritalandir"
+      "choiceB": "Yıldızları haritalandır"
     },
     "industrial": {
       "year": "MS 1850",
@@ -91,17 +91,17 @@
     },
     "modern": {
       "year": "MS 1920",
-      "title": "Modern Cag",
-      "scene": "Caz muzigi goz alici bir sehir gecesini dolduruyor. Tiyatro isiklari parlıyor, sessiz bir kafede biri dunyayi degistirecek sozculer yaziyor.",
+      "title": "Modern Çağ",
+      "scene": "Caz müziği göz alıcı bir şehir gecesini dolduruyor. Tiyatro ışıkları parlıyor, sessiz bir kafede biri dünyayı değiştirecek sözcükler yazıyor.",
       "choiceAIcon": "🎭",
       "choiceA": "Sahnede parla",
       "choiceBIcon": "✍️",
-      "choiceB": "Yalnizlikta yaz"
+      "choiceB": "Yalnızlıkta yaz"
     }
   },
   "types": {
     "knight": {
-      "name": "Sovalye Komutan",
+      "name": "Şövalye Komutan",
       "era": "Ortaçağ Avrupa (XII. yy) · Normandiya, Fransa"
     },
     "scholar": {
@@ -113,7 +113,7 @@
       "era": "Rönesans (XV. yy) · Floransa, İtalya"
     },
     "royal": {
-      "name": "Bilge Hukumdar",
+      "name": "Bilge Hükümdar",
       "era": "Bizans İmparatorluğu (VI. yy) · Konstantinopolis"
     },
     "explorer": {
@@ -121,11 +121,11 @@
       "era": "Keşifler Çağı (XVI. yy) · Lizbon, Portekiz"
     },
     "healer": {
-      "name": "Orman Sifacisi",
+      "name": "Orman Şifacısı",
       "era": "Kelt Dönemi (V. yy) · İrlanda/İskoçya"
     },
     "oracle": {
-      "name": "Tapinak Kahini",
+      "name": "Tapınak Kâhini",
       "era": "Antik Yunanistan (MÖ V. yy) · Delphi"
     },
     "pirate": {
