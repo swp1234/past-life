@@ -1,7 +1,7 @@
 {
   "app": {
-    "title": "Viaje de historia de vidas pasadas - 6 escenas ficticias | DopaBrain",
-    "shortTitle": "Viaje de historia de vidas pasadas",
+    "title": "Test de vidas pasadas - una historia por diversión con 6 elecciones | DopaBrain",
+    "shortTitle": "Test de vidas pasadas",
     "description": "Una actividad histórica ficticia de seis escenas con elecciones privadas."
   },
   "common": {
@@ -11,7 +11,7 @@
   },
   "intro": {
     "eyebrow": "HISTORIA FICTICIA · 6 ESCENAS",
-    "title": "Viaje de historia de vidas pasadas",
+    "title": "Test de vidas pasadas",
     "subtitle": "Elige un camino en seis escenas históricas ficticias y lee el breve relato de vida pasada que forman tus elecciones.",
     "boundaryTitle": "Límite de entretenimiento",
     "boundary": "Esta actividad no identifica una vida pasada real ni recupera recuerdos. Es una propuesta de reflexión ficticia.",

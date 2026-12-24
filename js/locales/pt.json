@@ -1,7 +1,7 @@
 {
   "app": {
-    "title": "Jornada de história de vida passada - 6 cenas fictícias | DopaBrain",
-    "shortTitle": "Jornada de vida passada",
+    "title": "Teste de vidas passadas - uma história só por diversão com 6 escolhas | DopaBrain",
+    "shortTitle": "Teste de vidas passadas",
     "description": "Uma atividade histórica fictícia de seis cenas com escolhas privadas."
   },
   "common": {
@@ -11,7 +11,7 @@
   },
   "intro": {
     "eyebrow": "HISTÓRIA FICTÍCIA · 6 CENAS",
-    "title": "Jornada de história de vida passada",
+    "title": "Teste de vidas passadas",
     "subtitle": "Escolha caminhos em seis cenas históricas fictícias e leia a pequena história de vida passada que suas escolhas formam.",
     "boundaryTitle": "Limite de entretenimento",
     "boundary": "Esta atividade não identifica uma vida passada real nem recupera memórias. É um estímulo fictício de reflexão.",

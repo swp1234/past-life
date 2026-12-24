@@ -1,7 +1,7 @@
 {
   "app": {
-    "title": "Reise durch eine frühere Lebensgeschichte - 6 fiktive Szenen | DopaBrain",
-    "shortTitle": "Frühere-Leben-Geschichte",
+    "title": "Früheres-Leben-Test - Eine Geschichte zum Spaß aus 6 Entscheidungen | DopaBrain",
+    "shortTitle": "Früheres-Leben-Test",
     "description": "Eine fiktive historische Aktivität mit sechs Szenen und privaten Entscheidungen."
   },
   "common": {
@@ -11,7 +11,7 @@
   },
   "intro": {
     "eyebrow": "FIKTIVE GESCHICHTE · 6 SZENEN",
-    "title": "Reise durch eine frühere Lebensgeschichte",
+    "title": "Früheres-Leben-Test",
     "subtitle": "Wähle Wege in sechs fiktiven historischen Szenen und lies die kurze Geschichte eines früheren Lebens, die daraus entsteht.",
     "boundaryTitle": "Unterhaltungsgrenze",
     "boundary": "Diese Aktivität kann kein echtes früheres Leben erkennen oder Erinnerungen wiederherstellen. Sie ist ein fiktiver Reflexionsanstoß.",

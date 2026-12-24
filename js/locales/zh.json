@@ -1,7 +1,7 @@
 {
   "app": {
-    "title": "前世故事旅程 - 6个虚构场景 | DopaBrain",
-    "shortTitle": "前世故事旅程",
+    "title": "前世测试 - 六个选择写成的趣味前世故事 | DopaBrain",
+    "shortTitle": "前世测试",
     "description": "一个保留本地选择的六场景虚构历史故事活动。"
   },
   "common": {
@@ -11,7 +11,7 @@
   },
   "intro": {
     "eyebrow": "虚构故事 · 6个场景",
-    "title": "前世故事旅程",
+    "title": "前世测试",
     "subtitle": "在六个虚构的历史场景中选择去路，读一篇由你的选择连成的前世小故事。",
     "boundaryTitle": "娱乐范围",
     "boundary": "本活动不能识别真实前世，也不能恢复记忆。它只是虚构的反思提示。",

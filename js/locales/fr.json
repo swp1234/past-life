@@ -1,7 +1,7 @@
 {
   "app": {
-    "title": "Voyage d'histoire de vie antérieure - 6 scènes fictives | DopaBrain",
-    "shortTitle": "Voyage de vie antérieure",
+    "title": "Test de vie antérieure - une histoire pour rire en 6 choix | DopaBrain",
+    "shortTitle": "Test de vie antérieure",
     "description": "Une activité historique fictive en six scènes avec des choix privés."
   },
   "common": {
@@ -11,7 +11,7 @@
   },
   "intro": {
     "eyebrow": "HISTOIRE FICTIVE · 6 SCÈNES",
-    "title": "Voyage d'histoire de vie antérieure",
+    "title": "Test de vie antérieure",
     "subtitle": "Choisissez un chemin dans six scènes historiques fictives et lisez la courte histoire de vie antérieure que vos choix composent.",
     "boundaryTitle": "Limite de divertissement",
     "boundary": "Cette activité ne peut ni identifier une vie antérieure réelle ni récupérer des souvenirs. C'est une invitation fictive à réfléchir.",
