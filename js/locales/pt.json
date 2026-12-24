@@ -47,7 +47,7 @@
     "egypt": {
       "year": "3000 a.C.",
       "title": "Egito Antigo",
-      "scene": "A luz da lua se derrama entre as colunas de pedra de um grande templo. A cerimonia de coroacao do Farao esta prestes a comecar. Milhares de olhares estao fixos em voce.",
+      "scene": "A luz da lua se derrama entre as colunas de pedra de um grande templo. A cerimônia de coroação do Faraó está prestes a começar. Milhares de olhares estão fixos em você.",
       "choiceAIcon": "🔥",
       "choiceA": "Liderar o ritual",
       "choiceBIcon": "📜",
@@ -56,7 +56,7 @@
     "medieval": {
       "year": "1200 d.C.",
       "title": "Europa Medieval",
-      "scene": "A neblina se agarra as muralhas do castelo. Ao longe, trombetas de guerra soam, enquanto rosas florescem no patio. O momento de escolher chegou.",
+      "scene": "A neblina se agarra às muralhas do castelo. Ao longe, trombetas de guerra soam, enquanto rosas florescem no pátio. O momento de escolher chegou.",
       "choiceAIcon": "⚔️",
       "choiceA": "Empunhar a espada",
       "choiceBIcon": "🌿",
@@ -65,16 +65,16 @@
     "renaissance": {
       "year": "1500 d.C.",
       "title": "Renascimento",
-      "scene": "Um atelie florentino se enche com o aroma de tinta. Pela janela, navios de expedicao se preparam para zarpar rumo a novos continentes.",
+      "scene": "Um ateliê florentino se enche com o aroma de tinta. Pela janela, navios de expedição se preparam para zarpar rumo a novos continentes.",
       "choiceAIcon": "🎨",
       "choiceA": "Criar arte",
       "choiceBIcon": "💰",
-      "choiceB": "Financiar a expedicao"
+      "choiceB": "Financiar a expedição"
     },
     "exploration": {
       "year": "1700 d.C.",
-      "title": "Era das Exploracoes",
-      "scene": "Velas tremulam em um navio ancorado no porto. Um mundo desconhecido espera alem do mar, enquanto no observatorio uma nova constelacao foi descoberta.",
+      "title": "Era das Explorações",
+      "scene": "Velas tremulam em um navio ancorado no porto. Um mundo desconhecido espera além do mar, enquanto no observatório uma nova constelação foi descoberta.",
       "choiceAIcon": "⚓",
       "choiceA": "Zarpar",
       "choiceBIcon": "⭐",
@@ -82,8 +82,8 @@
     },
     "industrial": {
       "year": "1850 d.C.",
-      "title": "Revolucao Industrial",
-      "scene": "Motores a vapor rugem e fumaca sobe das chamines das fabricas. Enquanto isso, no campo, as pessoas ainda acreditam no poder de cura da natureza.",
+      "title": "Revolução Industrial",
+      "scene": "Motores a vapor rugem e fumaça sobe das chaminés das fábricas. Enquanto isso, no campo, as pessoas ainda acreditam no poder de cura da natureza.",
       "choiceAIcon": "⚙️",
       "choiceA": "Construir a maquina",
       "choiceBIcon": "💚",
@@ -92,45 +92,45 @@
     "modern": {
       "year": "1920 d.C.",
       "title": "Era Moderna",
-      "scene": "O jazz preenche uma noite urbana deslumbrante. Luzes do teatro brilham, enquanto em um cafe tranquilo alguem escreve palavras que mudarao o mundo.",
+      "scene": "O jazz preenche uma noite urbana deslumbrante. Luzes do teatro brilham, enquanto em um café tranquilo alguém escreve palavras que mudarão o mundo.",
       "choiceAIcon": "🎭",
       "choiceA": "Brilhar no palco",
       "choiceBIcon": "✍️",
-      "choiceB": "Escrever na solidao"
+      "choiceB": "Escrever na solidão"
     }
   },
   "types": {
     "knight": {
       "name": "Comandante Cavaleiro",
-      "era": "Europa Medieval (sec. XII) · Normandia, Franca"
+      "era": "Europa Medieval (séc. XII) · Normandia, França"
     },
     "scholar": {
       "name": "Erudito Real",
-      "era": "Egito Antigo (sec. XV a.C.) · Tebas"
+      "era": "Egito Antigo (séc. XV a.C.) · Tebas"
     },
     "painter": {
       "name": "Pintor Renascentista",
-      "era": "Renascimento (sec. XV) · Florenca, Italia"
+      "era": "Renascimento (séc. XV) · Florença, Itália"
     },
     "royal": {
-      "name": "Monarca Sabio",
-      "era": "Imperio Bizantino (sec. VI) · Constantinopla"
+      "name": "Monarca Sábio",
+      "era": "Império Bizantino (séc. VI) · Constantinopla"
     },
     "explorer": {
       "name": "Grande Explorador",
-      "era": "Era das Exploracoes (sec. XVI) · Lisboa, Portugal"
+      "era": "Era das Explorações (séc. XVI) · Lisboa, Portugal"
     },
     "healer": {
       "name": "Curandeiro da Floresta",
-      "era": "Era Celta (sec. V) · Irlanda/Escocia"
+      "era": "Era Celta (séc. V) · Irlanda/Escócia"
     },
     "oracle": {
       "name": "Oraculo do Templo",
-      "era": "Grecia Antiga (sec. V a.C.) · Delfos"
+      "era": "Grécia Antiga (séc. V a.C.) · Delfos"
     },
     "pirate": {
       "name": "Capitao Pirata",
-      "era": "Era de Ouro da Pirataria (sec. XVII) · Caribe"
+      "era": "Era de Ouro da Pirataria (séc. XVII) · Caribe"
     }
   },
   "help": {

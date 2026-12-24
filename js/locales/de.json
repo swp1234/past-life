@@ -46,8 +46,8 @@
   "eras": {
     "egypt": {
       "year": "3000 v. Chr.",
-      "title": "Altes Aegypten",
-      "scene": "Mondlicht ergiesst sich zwischen den Steinsaeulen eines grossen Tempels. Die Kroenungszeremonie des Pharaos steht bevor. Tausende Augen sind auf dich gerichtet.",
+      "title": "Altes Ägypten",
+      "scene": "Mondlicht ergießt sich zwischen den Steinsäulen eines großen Tempels. Die Krönungszeremonie des Pharaos steht bevor. Tausende Augen sind auf dich gerichtet.",
       "choiceAIcon": "🔥",
       "choiceA": "Das Ritual leiten",
       "choiceBIcon": "📜",
@@ -56,7 +56,7 @@
     "medieval": {
       "year": "1200 n. Chr.",
       "title": "Mittelalterliches Europa",
-      "scene": "Nebel umhuellt die Burgmauern. In der Ferne erklingen Kriegstrompeten, waehrend Rosen im Innenhof bluehen. Der Moment der Entscheidung ist gekommen.",
+      "scene": "Nebel umhüllt die Burgmauern. In der Ferne erklingen Kriegstrompeten, während Rosen im Innenhof blühen. Der Moment der Entscheidung ist gekommen.",
       "choiceAIcon": "⚔️",
       "choiceA": "Das Schwert ergreifen",
       "choiceBIcon": "🌿",
@@ -65,7 +65,7 @@
     "renaissance": {
       "year": "1500 n. Chr.",
       "title": "Renaissance",
-      "scene": "Eine florentinische Werkstatt ist erfuellt vom Duft der Farben. Durch das Fenster bereiten Expeditionsschiffe die Abfahrt zu neuen Kontinenten vor.",
+      "scene": "Eine florentinische Werkstatt ist erfüllt vom Duft der Farben. Durch das Fenster bereiten Expeditionsschiffe die Abfahrt zu neuen Kontinenten vor.",
       "choiceAIcon": "🎨",
       "choiceA": "Kunst erschaffen",
       "choiceBIcon": "💰",
@@ -74,7 +74,7 @@
     "exploration": {
       "year": "1700 n. Chr.",
       "title": "Zeitalter der Entdeckungen",
-      "scene": "Segel flattern an einem Schiff im Hafen. Jenseits des Meeres wartet eine unbekannte Welt, waehrend im Observatorium eine neue Sternenkonstellation entdeckt wurde.",
+      "scene": "Segel flattern an einem Schiff im Hafen. Jenseits des Meeres wartet eine unbekannte Welt, während im Observatorium eine neue Sternenkonstellation entdeckt wurde.",
       "choiceAIcon": "⚓",
       "choiceA": "In See stechen",
       "choiceBIcon": "⭐",
@@ -83,7 +83,7 @@
     "industrial": {
       "year": "1850 n. Chr.",
       "title": "Industrielle Revolution",
-      "scene": "Dampfmaschinen droehnen und Rauch steigt aus Fabrikschornsteinen. Auf dem Land glauben die Menschen noch an die Heilkraft der Natur.",
+      "scene": "Dampfmaschinen dröhnen und Rauch steigt aus Fabrikschornsteinen. Auf dem Land glauben die Menschen noch an die Heilkraft der Natur.",
       "choiceAIcon": "⚙️",
       "choiceA": "Die Maschine bauen",
       "choiceBIcon": "💚",
@@ -91,10 +91,10 @@
     },
     "modern": {
       "year": "1920 n. Chr.",
-      "title": "Fruehe Moderne",
-      "scene": "Jazz erfuellt eine schillernde Stadtnacht. Theaterlichter leuchten, waehrend in einem stillen Cafe jemand Worte schreibt, die die Welt veraendern werden.",
+      "title": "Frühe Moderne",
+      "scene": "Jazz erfüllt eine schillernde Stadtnacht. Theaterlichter leuchten, während in einem stillen Café jemand Worte schreibt, die die Welt verändern werden.",
       "choiceAIcon": "🎭",
-      "choiceA": "Auf der Buehne glaenzen",
+      "choiceA": "Auf der Bühne glänzen",
       "choiceBIcon": "✍️",
       "choiceB": "In Einsamkeit schreiben"
     }
@@ -105,8 +105,8 @@
       "era": "Mittelalterliches Europa (12. Jh.) · Normandie, Frankreich"
     },
     "scholar": {
-      "name": "Koeniglicher Gelehrter",
-      "era": "Altes Aegypten (15. Jh. v. Chr.) · Theben"
+      "name": "Königlicher Gelehrter",
+      "era": "Altes Ägypten (15. Jh. v. Chr.) · Theben"
     },
     "painter": {
       "name": "Renaissance-Maler",
@@ -117,19 +117,19 @@
       "era": "Byzantinisches Reich (6. Jh.) · Konstantinopel"
     },
     "explorer": {
-      "name": "Grosser Entdecker",
+      "name": "Großer Entdecker",
       "era": "Zeitalter der Entdeckungen (16. Jh.) · Lissabon, Portugal"
     },
     "healer": {
       "name": "Waldheiler",
-      "era": "Keltische Aera (5. Jh.) · Irland/Schottland"
+      "era": "Keltische Ära (5. Jh.) · Irland/Schottland"
     },
     "oracle": {
       "name": "Tempelorakel",
       "era": "Antikes Griechenland (5. Jh. v. Chr.) · Delphi"
     },
     "pirate": {
-      "name": "Piratenkapitaen",
+      "name": "Piratenkapitän",
       "era": "Goldenes Zeitalter der Piraterie (17. Jh.) · Karibik"
     }
   },

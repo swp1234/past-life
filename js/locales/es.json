@@ -47,7 +47,7 @@
     "egypt": {
       "year": "3000 a.C.",
       "title": "Antiguo Egipto",
-      "scene": "La luz de la luna se filtra entre las columnas de piedra de un gran templo. La ceremonia de coronacion del Faraon esta a punto de comenzar. Miles de miradas se fijan en ti.",
+      "scene": "La luz de la luna se filtra entre las columnas de piedra de un gran templo. La ceremonia de coronación del Faraón está a punto de comenzar. Miles de miradas se fijan en ti.",
       "choiceAIcon": "🔥",
       "choiceA": "Dirigir el ritual",
       "choiceBIcon": "📜",
@@ -60,21 +60,21 @@
       "choiceAIcon": "⚔️",
       "choiceA": "Empunar la espada",
       "choiceBIcon": "🌿",
-      "choiceB": "Cuidar el jardin"
+      "choiceB": "Cuidar el jardín"
     },
     "renaissance": {
       "year": "1500 d.C.",
       "title": "Renacimiento",
-      "scene": "Un taller florentino se llena con el aroma de la pintura. Por la ventana, los barcos de expedicion se preparan para zarpar hacia nuevos continentes.",
+      "scene": "Un taller florentino se llena con el aroma de la pintura. Por la ventana, los barcos de expedición se preparan para zarpar hacia nuevos continentes.",
       "choiceAIcon": "🎨",
       "choiceA": "Crear arte",
       "choiceBIcon": "💰",
-      "choiceB": "Financiar la expedicion"
+      "choiceB": "Financiar la expedición"
     },
     "exploration": {
       "year": "1700 d.C.",
-      "title": "Era de Exploracion",
-      "scene": "Las velas ondean en un barco atracado en el puerto. Un mundo desconocido espera mas alla del mar, mientras en el observatorio se descubre una nueva constelacion.",
+      "title": "Era de Exploración",
+      "scene": "Las velas ondean en un barco atracado en el puerto. Un mundo desconocido espera más allá del mar, mientras en el observatorio se descubre una nueva constelación.",
       "choiceAIcon": "⚓",
       "choiceA": "Zarpar al mar",
       "choiceBIcon": "⭐",
@@ -82,8 +82,8 @@
     },
     "industrial": {
       "year": "1850 d.C.",
-      "title": "Revolucion Industrial",
-      "scene": "Los motores de vapor rugen y el humo se eleva de las chimeneas. Mientras tanto, en el campo, la gente aun cree en el poder curativo de la naturaleza.",
+      "title": "Revolución Industrial",
+      "scene": "Los motores de vapor rugen y el humo se eleva de las chimeneas. Mientras tanto, en el campo, la gente aún cree en el poder curativo de la naturaleza.",
       "choiceAIcon": "⚙️",
       "choiceA": "Construir la maquina",
       "choiceBIcon": "💚",
@@ -92,7 +92,7 @@
     "modern": {
       "year": "1920 d.C.",
       "title": "Era Moderna",
-      "scene": "El jazz llena una deslumbrante noche urbana. Las luces del teatro brillan, mientras en un cafe tranquilo alguien escribe palabras que cambiaran el mundo.",
+      "scene": "El jazz llena una deslumbrante noche urbana. Las luces del teatro brillan, mientras en un café tranquilo alguien escribe palabras que cambiarán el mundo.",
       "choiceAIcon": "🎭",
       "choiceA": "Brillar en el escenario",
       "choiceBIcon": "✍️",
@@ -102,7 +102,7 @@
   "types": {
     "knight": {
       "name": "Comandante Caballero",
-      "era": "Europa Medieval (s. XII) · Normandia, Francia"
+      "era": "Europa Medieval (s. XII) · Normandía, Francia"
     },
     "scholar": {
       "name": "Erudito Real",
@@ -118,7 +118,7 @@
     },
     "explorer": {
       "name": "Gran Explorador",
-      "era": "Era de Exploracion (s. XVI) · Lisboa, Portugal"
+      "era": "Era de Exploración (s. XVI) · Lisboa, Portugal"
     },
     "healer": {
       "name": "Sanador del Bosque",
@@ -130,7 +130,7 @@
     },
     "pirate": {
       "name": "Capitan Pirata",
-      "era": "Edad de Oro de la Pirateria (s. XVII) · Caribe"
+      "era": "Edad de Oro de la Piratería (s. XVII) · Caribe"
     }
   },
   "help": {

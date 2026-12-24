@@ -46,8 +46,8 @@
   "eras": {
     "egypt": {
       "year": "3000 av. J.-C.",
-      "title": "Egypte Ancienne",
-      "scene": "Le clair de lune se deverse entre les colonnes de pierre d'un grand temple. La ceremonie de couronnement du Pharaon est sur le point de commencer. Des milliers de regards sont fixes sur vous.",
+      "title": "Égypte Ancienne",
+      "scene": "Le clair de lune se déverse entre les colonnes de pierre d'un grand temple. La cérémonie de couronnement du Pharaon est sur le point de commencer. Des milliers de regards sont fixés sur vous.",
       "choiceAIcon": "🔥",
       "choiceA": "Diriger le rituel",
       "choiceBIcon": "📜",
@@ -55,8 +55,8 @@
     },
     "medieval": {
       "year": "1200 ap. J.-C.",
-      "title": "Europe Medievale",
-      "scene": "La brume s'accroche aux murs du chateau. Au loin, les trompettes de guerre retentissent, tandis que les roses fleurissent dans la cour. Le moment du choix est arrive.",
+      "title": "Europe Médiévale",
+      "scene": "La brume s'accroche aux murs du château. Au loin, les trompettes de guerre retentissent, tandis que les roses fleurissent dans la cour. Le moment du choix est arrivé.",
       "choiceAIcon": "⚔️",
       "choiceA": "Prendre l'epee",
       "choiceBIcon": "🌿",
@@ -65,48 +65,48 @@
     "renaissance": {
       "year": "1500 ap. J.-C.",
       "title": "Renaissance",
-      "scene": "Un atelier florentin est empli du parfum de la peinture. Par la fenetre, les navires d'expedition se preparent a naviguer vers de nouveaux continents.",
+      "scene": "Un atelier florentin est empli du parfum de la peinture. Par la fenêtre, les navires d'expédition se préparent à naviguer vers de nouveaux continents.",
       "choiceAIcon": "🎨",
-      "choiceA": "Creer de l'art",
+      "choiceA": "Créer de l'art",
       "choiceBIcon": "💰",
-      "choiceB": "Financer l'expedition"
+      "choiceB": "Financer l'expédition"
     },
     "exploration": {
       "year": "1700 ap. J.-C.",
-      "title": "Ere des Explorations",
-      "scene": "Les voiles flottent sur un navire amarre au port. Un monde inconnu attend au-dela de la mer, tandis qu'a l'observatoire, une nouvelle constellation a ete decouverte.",
+      "title": "Ère des Explorations",
+      "scene": "Les voiles flottent sur un navire amarré au port. Un monde inconnu attend au-delà de la mer, tandis qu'à l'observatoire, une nouvelle constellation a été découverte.",
       "choiceAIcon": "⚓",
       "choiceA": "Prendre la mer",
       "choiceBIcon": "⭐",
-      "choiceB": "Cartographier les etoiles"
+      "choiceB": "Cartographier les étoiles"
     },
     "industrial": {
       "year": "1850 ap. J.-C.",
-      "title": "Revolution Industrielle",
-      "scene": "Les machines a vapeur rugissent et la fumee s'eleve des cheminees d'usine. Pendant ce temps, a la campagne, les gens croient encore au pouvoir guerisseur de la nature.",
+      "title": "Révolution Industrielle",
+      "scene": "Les machines à vapeur rugissent et la fumée s'élève des cheminées d'usine. Pendant ce temps, à la campagne, les gens croient encore au pouvoir guérisseur de la nature.",
       "choiceAIcon": "⚙️",
       "choiceA": "Construire la machine",
       "choiceBIcon": "💚",
-      "choiceB": "Guerir les gens"
+      "choiceB": "Guérir les gens"
     },
     "modern": {
       "year": "1920 ap. J.-C.",
-      "title": "Epoque Moderne",
-      "scene": "Le jazz emplit une nuit urbaine eblouissante. Les lumieres du theatre brillent, tandis que dans un cafe tranquille, quelqu'un ecrit des mots qui changeront le monde.",
+      "title": "Époque Moderne",
+      "scene": "Le jazz emplit une nuit urbaine éblouissante. Les lumières du théâtre brillent, tandis que dans un café tranquille, quelqu'un écrit des mots qui changeront le monde.",
       "choiceAIcon": "🎭",
       "choiceA": "Briller sur scene",
       "choiceBIcon": "✍️",
-      "choiceB": "Ecrire dans la solitude"
+      "choiceB": "Écrire dans la solitude"
     }
   },
   "types": {
     "knight": {
       "name": "Commandant Chevalier",
-      "era": "Europe Medievale (XIIe s.) · Normandie, France"
+      "era": "Europe Médiévale (XIIe s.) · Normandie, France"
     },
     "scholar": {
-      "name": "Erudit Royal",
-      "era": "Egypte Ancienne (XVe s. av. J.-C.) · Thebes"
+      "name": "Érudit Royal",
+      "era": "Égypte Ancienne (XVe s. av. J.-C.) · Thèbes"
     },
     "painter": {
       "name": "Peintre de la Renaissance",
@@ -118,19 +118,19 @@
     },
     "explorer": {
       "name": "Grand Explorateur",
-      "era": "Ere des Explorations (XVIe s.) · Lisbonne, Portugal"
+      "era": "Ère des Explorations (XVIe s.) · Lisbonne, Portugal"
     },
     "healer": {
-      "name": "Guerisseur de la Foret",
-      "era": "Ere Celtique (Ve s.) · Irlande/Ecosse"
+      "name": "Guérisseur de la Forêt",
+      "era": "Ère Celtique (Ve s.) · Irlande/Écosse"
     },
     "oracle": {
       "name": "Oracle du Temple",
-      "era": "Grece Antique (Ve s. av. J.-C.) · Delphes"
+      "era": "Grèce Antique (Ve s. av. J.-C.) · Delphes"
     },
     "pirate": {
       "name": "Capitaine Pirate",
-      "era": "Age d'Or de la Piraterie (XVIIe s.) · Caraibes"
+      "era": "Âge d'Or de la Piraterie (XVIIe s.) · Caraïbes"
     }
   },
   "help": {
