@@ -12,10 +12,10 @@
   "intro": {
     "eyebrow": "KISAH FIKSI · 6 ADEGAN",
     "title": "Perjalanan Kisah Kehidupan Lampau",
-    "subtitle": "Pilih jalan di enam adegan sejarah fiksi dan dapatkan satu peran cerita.",
+    "subtitle": "Pilih jalan di enam adegan sejarah fiksi, lalu baca kisah singkat kehidupan lampau yang terangkai dari pilihan Anda.",
     "boundaryTitle": "Batas hiburan",
     "boundary": "Aktivitas ini tidak dapat mengenali kehidupan lampau nyata atau memulihkan ingatan. Ini adalah pemantik refleksi fiksi.",
-    "formula": "Aturan terbuka: setiap pilihan memberi 3, 2, dan 1 poin pada tiga peran. Total tertinggi menang; urutan tetap memecahkan seri.",
+    "formula": "Aturan terbuka: setiap pilihan memberi 3, 2, dan 1 poin pada tiga peran. Total tertinggi menang. Jika seri, yang menang adalah peran dengan poin lebih banyak pada adegan terakhir saat poin mereka berbeda.",
     "start": "Masuk ke enam adegan"
   },
   "journey": {
@@ -26,12 +26,14 @@
   "result": {
     "eyebrow": "KISAH SELESAI",
     "title": "Peran cerita fiksi Anda",
-    "summary": "{name} adalah peran dari enam pilihan pada sesi ini.",
     "boundaryTitle": "Pahami batas hasil",
     "boundary": "Peran hanya menggambarkan pilihan dalam aktivitas ini. Ini bukan bukti identitas, ingatan, atau sejarah.",
     "retry": "Jelajah lagi",
     "share": "Bagikan aktivitas",
-    "copied": "Tautan disalin"
+    "copied": "Tautan disalin",
+    "save": "Simpan kartu kisah",
+    "saved": "Kartu tersimpan",
+    "saveFailed": "Kartu gagal disimpan"
   },
   "related": {
     "title": "Lanjutkan dengan hiburan lain",
@@ -45,13 +47,17 @@
   },
   "eras": {
     "egypt": {
-      "year": "3000 SM",
+      "year": "2000 SM",
       "title": "Mesir Kuno",
-      "scene": "Cahaya bulan menerobos pilar-pilar batu kuil agung. Upacara penobatan Firaun akan segera dimulai. Ribuan mata tertuju padamu.",
+      "scene": "Cahaya bulan menerobos pilar-pilar batu kuil agung. Upacara penobatan Firaun akan segera dimulai. Ribuan mata tertuju pada Anda.",
       "choiceAIcon": "🔥",
       "choiceA": "Memimpin ritual",
       "choiceBIcon": "📜",
-      "choiceB": "Mencatat pengetahuan"
+      "choiceB": "Mencatat pengetahuan",
+      "storyA": "Anda mengangkat obor di depan kuil dan memimpin penobatan. Saat manik biru di pergelangan tangan Anda berkilau kena cahaya api, iring-iringan panjang itu mulai bergerak.",
+      "turnA": "Malam di Mesir ketika Anda berdiri di depan semua orang alih-alih mencatat. Kalau Anda mengambil papirus, kisah ini akan dimulai jauh lebih sunyi. Pada manik itu masih ada jelaga obor.",
+      "storyB": "Anda duduk di bayangan pilar dan mencatat urutan upacara di atas papirus. Gulungan yang selesai Anda ikat dengan tali bermanik biru.",
+      "turnB": "Malam di Mesir ketika Anda menulis di bayangan alih-alih memimpin upacara. Kalau Anda mengambil obor, orang banyak sudah memandang Anda sejak adegan pertama. Pada manik itu masih ada noda tinta."
     },
     "medieval": {
       "year": "1200 M",
@@ -60,16 +66,24 @@
       "choiceAIcon": "⚔️",
       "choiceA": "Mengangkat pedang",
       "choiceBIcon": "🌿",
-      "choiceB": "Merawat taman"
+      "choiceB": "Merawat taman",
+      "storyA": "Saat terompet berbunyi, Anda mengambil pedang dan keluar lewat gerbang. Manik biru tua dari pasar tergantung di gagang pedang dan berdetak setiap kali Anda melangkah.",
+      "turnA": "Pagi berkabut ketika Anda memilih pedang, bukan taman. Kalau tetap di halaman, tangan Anda akan berlumur tanah. Manik itu masih gompal karena membentur gagang pedang.",
+      "storyB": "Terompet berbunyi, tetapi Anda tetap di halaman merawat mawar dan tanaman obat. Sebuah manik biru muncul dari tanah, lalu Anda gantung di dahan mawar.",
+      "turnB": "Pagi berkabut ketika Anda memilih taman, bukan pedang. Kalau keluar lewat gerbang, Anda tidak akan melihat mawar mekar. Pada manik itu masih ada goresan halus dari duri."
     },
     "renaissance": {
       "year": "1500 M",
       "title": "Renaisans",
-      "scene": "Bengkel Florentine dipenuhi aroma cat. Dari jendela, kapal ekspedisi bersiap berlayar menuju benua baru.",
+      "scene": "Sebuah bengkel di Florence dipenuhi aroma cat. Di jalan di luar jendela, para pedagang mencari orang yang mau membiayai kapal untuk menemukan jalur laut baru.",
       "choiceAIcon": "🎨",
       "choiceA": "Menciptakan seni",
       "choiceBIcon": "💰",
-      "choiceB": "Mendanai ekspedisi"
+      "choiceB": "Mendanai ekspedisi",
+      "storyA": "Anda menggerus pigmen sampai larut malam di sebuah bengkel di Florence. Di samping Anda ada manik biru dari pedagang barang antik, dan langit di lukisan Anda beri warna yang persis sama.",
+      "turnA": "Sore di Florence ketika Anda mengambil kuas alih-alih membiayai pelayaran. Kalau menandatanganinya, Anda akan menghitung hari sampai kapal pulang. Di lubang manik itu masih ada sisa cat.",
+      "storyB": "Di sebuah meja di Florence, Anda menandatangani biaya untuk pelayaran jauh. Manik biru yang Anda berikan kepada kapten sebagai jimat kembali beberapa tahun kemudian, penuh garam.",
+      "turnB": "Sore di Florence ketika Anda menaruh uang pada pelayaran alih-alih mengambil kuas. Kalau memilih lukisan, laut hanya akan ada di kanvas. Pada manik itu masih ada bekas garam putih."
     },
     "exploration": {
       "year": "1700 M",
@@ -78,7 +92,11 @@
       "choiceAIcon": "⚓",
       "choiceA": "Berlayar",
       "choiceBIcon": "⭐",
-      "choiceB": "Memetakan bintang"
+      "choiceB": "Memetakan bintang",
+      "storyA": "Anda naik ke kapal dan berdiri di haluan sampai pelabuhan tak terlihat lagi. Manik biru berguling di dalam kotak kompas mengikuti ombak.",
+      "turnA": "Pagi di pelabuhan ketika Anda naik kapal alih-alih mengamati bintang. Kalau tetap di observatorium, Anda akan membaca langit, bukan menyeberangi laut. Pada manik itu masih ada karat dari kotak kompas.",
+      "storyB": "Anda melepas kapal itu dan tetap di observatorium, mencatat bintang malam demi malam. Di peta langit Anda, manik biru menandai bintang yang belum bernama.",
+      "turnB": "Malam ketika Anda tetap di observatorium alih-alih naik kapal. Kalau berlayar, bintang tanpa nama itu akan dicatat orang lain. Pada manik itu masih ada tetesan lilin."
     },
     "industrial": {
       "year": "1850 M",
@@ -87,7 +105,11 @@
       "choiceAIcon": "⚙️",
       "choiceA": "Membangun mesin",
       "choiceBIcon": "💚",
-      "choiceB": "Menyembuhkan orang"
+      "choiceB": "Menyembuhkan orang",
+      "storyA": "Di pabrik yang penuh uap, Anda merakit mesin baru. Pada hari sekrup terakhir dikencangkan, Anda menggantung manik biru di samping pengukur tekanan dan menyalakannya untuk pertama kali.",
+      "turnA": "Hari di pabrik ketika Anda membuat mesin alih-alih merawat orang sakit. Dengan tas obat di tangan, Anda akan mendengarkan batuk, bukan uap. Manik itu masih sedikit berminyak.",
+      "storyB": "Anda tidak pergi ke pabrik, melainkan mendatangi rumah orang-orang sakit. Seorang anak yang ketakutan Anda pinjami manik biru, untuk dikembalikan kalau sudah sembuh.",
+      "turnB": "Hari di desa ketika Anda merawat orang alih-alih membuat mesin. Di pabrik, Anda tidak akan bertemu anak yang tertidur sambil menggenggam manik itu. Baunya masih seperti tanaman obat."
     },
     "modern": {
       "year": "1920 M",
@@ -96,46 +118,95 @@
       "choiceAIcon": "🎭",
       "choiceA": "Bersinar di panggung",
       "choiceBIcon": "✍️",
-      "choiceB": "Menulis dalam kesendirian"
+      "choiceB": "Menulis dalam kesendirian",
+      "storyA": "Anda naik ke panggung teater diiringi musik jazz. Hanya Anda yang tahu ada manik biru dijahit di bagian dalam kostum.",
+      "turnA": "Malam ketika Anda berdiri di bawah lampu panggung alih-alih menulis sendirian. Di kafe, Anda akan mendengar goresan pena, bukan tepuk tangan. Pada manik itu masih tersangkut sehelai benang kostum.",
+      "storyB": "Setiap malam Anda menulis di sudut kafe yang tenang. Saat kalimat macet, Anda memutar manik biru di ujung jari, sampai manik itu menjadi baris pertama buku pertama Anda.",
+      "turnB": "Malam ketika Anda menulis sendirian alih-alih naik panggung. Di teater, kalimat-kalimat itu mungkin menjadi dialog. Pada manik itu masih ada noda kopi."
     }
   },
   "types": {
     "knight": {
       "name": "Komandan Ksatria",
-      "era": "Eropa Abad Pertengahan (abad XII) · Normandia, Prancis"
+      "era": "Eropa Abad Pertengahan (abad XII) · Normandia, Prancis",
+      "core": "Pusat kehidupan ini adalah pedang yang Anda pilih pada tahun 1200, bukan taman. Jadilah kisah tentang tidak menyerahkan tempat berbahaya kepada orang lain.",
+      "life": "Anda memimpin sekelompok ksatria di Normandia. Saat berangkat Anda paling depan, saat pulang Anda paling belakang. Manik biru pemberian seorang peziarah terpasang di bagian dalam baju zirah.",
+      "ending": "Kini manik biru itu tergantung di gagang pintu sebuah rumah. Kebiasaan yang ditinggalkan kehidupan ini: menoleh setelah menyeberang jalan untuk memastikan semua sudah sampai.",
+      "second": "Kisah itu dibuka di gerbang kastel Normandia. Manik tersembunyi di balik baju zirah, dan Anda berkuda paling depan."
     },
     "scholar": {
       "name": "Cendekiawan Kerajaan",
-      "era": "Mesir Kuno (abad XV SM) · Thebes"
+      "era": "Mesir Kuno (abad XV SM) · Thebes",
+      "core": "Mencatat, merawat taman, mengamati bintang, menulis sendirian: Anda memilih setidaknya tiga dari empat hal ini. Jadilah kisah tentang melihat baik-baik dan mencatat sebelum terjun.",
+      "life": "Anda cendekiawan di istana Thebes. Setiap tahun Anda mencatat tinggi air Sungai Nil, dan kalau ada angka yang salah, Anda membetulkannya bahkan di depan raja. Manik biru tergantung di kotak kuas.",
+      "ending": "Kini manik biru itu tergantung di pita pembatas sebuah buku tebal. Kebiasaan yang ditinggalkan kehidupan ini: memeriksa sekali lagi angka yang sebenarnya boleh dilewatkan.",
+      "second": "Kisah itu dibuka saat fajar, ketika tinggi air Sungai Nil diukur. Manik tergantung di kotak kuas, dan Anda membetulkan satu angka."
     },
     "painter": {
       "name": "Pelukis Renaisans",
-      "era": "Renaisans (abad XV) · Florence, Italia"
+      "era": "Renaisans (abad XV) · Florence, Italia",
+      "core": "Anda memilih lukisan di Florence dan panggung pada tahun 1920. Jadilah kisah tentang mengeluarkan isi hati dan membiarkan orang lain melihatnya.",
+      "life": "Anda pelukis di Florence. Wajah orang-orang di sudut lukisan dinding Anda kerjakan lebih lama daripada tokoh utamanya. Manik biru masuk ke dalam lukisan sebagai kalung seorang anak.",
+      "ending": "Kini manik biru itu tergantung di sudut bingkai kecil. Kebiasaan yang ditinggalkan kehidupan ini: memberi nama pada warna langit senja.",
+      "second": "Kisah itu dibuka di depan lukisan dinding yang belum kering. Manik masuk ke dalam gambar, dan Anda menambah satu wajah di sudut."
     },
     "royal": {
       "name": "Penguasa Bijaksana",
-      "era": "Kekaisaran Bizantium (abad VI) · Konstantinopel"
+      "era": "Kekaisaran Bizantium (abad VI) · Konstantinopel",
+      "core": "Pusat kehidupan ini adalah mesin yang Anda putuskan untuk dibuat pada tahun 1850. Jadilah kisah tentang memegang urusan besar yang hanya bisa digerakkan bersama-sama.",
+      "life": "Anda memerintah di Konstantinopel, penguasa yang hanya ada dalam kisah ini. Sebelum memutuskan, Anda mendengarkan sampai habis penasihat yang tidak setuju, sambil memutar manik biru di telapak tangan.",
+      "ending": "Kini manik biru itu terletak di tengah meja dengan banyak kursi. Kebiasaan yang ditinggalkan kehidupan ini: bertanya dulu kepada orang yang paling diam sebelum memutuskan.",
+      "second": "Kisah itu dibuka di balai sidang yang luas di Konstantinopel. Manik berputar di telapak tangan, dan Anda mendengarkan sampai orang terakhir selesai."
     },
     "explorer": {
       "name": "Penjelajah Agung",
-      "era": "Era Penjelajahan (abad XVI) · Lisbon, Portugal"
+      "era": "Era Penjelajahan (abad XVI) · Lisbon, Portugal",
+      "core": "Pada tahun 1500 Anda membiayai pelayaran jauh, dan pada tahun 1700 Anda sendiri naik ke kapal. Jadilah kisah tentang akhirnya mendatangi sendiri tempat yang membuat penasaran.",
+      "life": "Anda penjelajah yang berangkat dari Lisbon. Setiap kali pulang, Anda menghapus garis pantai yang salah di peta dan menggambarnya lagi. Manik biru tergantung di tali tabung peta.",
+      "ending": "Kini manik biru itu tergantung di ritsleting tas perjalanan. Kebiasaan yang ditinggalkan kehidupan ini: sesekali memutar lewat gang lain, meski sudah hafal jalannya.",
+      "second": "Kisah itu dibuka di dermaga Lisbon sebelum matahari terbit. Manik tergantung di tabung peta, dan jari Anda menunjuk bagian peta yang kosong."
     },
     "healer": {
       "name": "Penyembuh Hutan",
-      "era": "Era Celtic (abad V) · Irlandia/Skotlandia"
+      "era": "Era Celtic (abad V) · Irlandia/Skotlandia",
+      "core": "Pusat kehidupan ini adalah tahun 1850, saat Anda merawat orang alih-alih membuat mesin. Jadilah kisah tentang melihat dulu satu orang yang ada di depan mata.",
+      "life": "Anda penyembuh yang tinggal di tepi hutan. Anda tahu tanaman obat mana tumbuh di bawah batu mana, dan selalu bangun kalau pintu diketuk tengah malam. Manik biru menjadi kancing kantong obat Anda.",
+      "ending": "Kini manik biru itu tergantung di pot bunga dekat jendela dapur. Kebiasaan yang ditinggalkan kehidupan ini: menanyakan kabar, lalu menunggu jawabannya sampai selesai.",
+      "second": "Kisah itu dibuka di rumah kecil di hutan yang sedang hujan. Manik menutup kantong obat, dan Anda bangun karena ketukan tengah malam."
     },
     "oracle": {
       "name": "Oracle Kuil",
-      "era": "Yunani Kuno (abad V SM) · Delphi"
+      "era": "Yunani Kuno (abad V SM) · Delphi",
+      "core": "Pusat kehidupan ini adalah tahun 1920, saat Anda menulis sendirian alih-alih naik panggung. Jadilah kisah tentang tidak buru-buru menjawab dan menyimpan pertanyaan lebih lama.",
+      "life": "Di kuil Delphi, Anda menyambut orang-orang yang datang dari jauh. Sebelum menyampaikan jawaban, Anda bertanya sekali lagi apa yang sebenarnya ingin mereka ketahui. Manik biru itu hadiah yang ditinggalkan seorang pengembara.",
+      "ending": "Kini manik biru itu terikat pada seberkas surat di dalam laci. Kebiasaan yang ditinggalkan kehidupan ini: menarik napas sekali sebelum menjawab.",
+      "second": "Kisah itu dibuka di jalan gunung menuju Delphi. Manik datang sebagai hadiah tamu tak dikenal, dan Anda mengulang pertanyaannya sekali lagi."
     },
     "pirate": {
       "name": "Kapten Bajak Laut",
-      "era": "Zaman Keemasan Bajak Laut (abad XVII) · Karibia"
+      "era": "Zaman Keemasan Bajak Laut (abad XVII) · Karibia",
+      "core": "Pusat kehidupan ini adalah tahun 1920, saat Anda memilih panggung, bukan menulis sendirian. Jadilah kisah tentang tidak takut dilihat orang dan berani memulai.",
+      "life": "Anda kapten kapal bajak laut di Karibia. Tujuan berlayar ditentukan lewat pemungutan suara awak kapal, dan Anda lebih suka memamerkan kisah lolos tipis daripada harta. Manik biru itu anting Anda.",
+      "ending": "Kini manik biru itu bergemerincing di gantungan kunci. Kebiasaan yang ditinggalkan kehidupan ini: berkata “ya sudah, saya duluan” saat semua orang ragu.",
+      "second": "Kisah itu dibuka dengan pemungutan suara di geladak, di Karibia. Manik berayun di telinga, dan Anda menunggu angin berubah arah."
     }
   },
   "help": {
     "title": "Menikmati ceritanya lebih jauh",
     "p1": "Enam adegan bergerak dari Mesir kuno ke zaman berikutnya, dan setiap kali Anda memilih satu dari dua peran. Pilih yang menarik untuk dilakukan, bukan yang terdengar mulia. Pilihan lain bisa membawa akhir yang berbeda.",
     "p2": "Jadikan peran yang muncul sebagai ide menulis: beri tokoh itu nama, satu kekhawatiran, dan satu teman, lalu tulis lima baris tentang hari biasanya. Saat berkumpul, biarkan orang lain menebak pilihan Anda lebih dulu."
+  },
+  "story": {
+    "heading": "Kisah yang terangkai dari enam pilihan Anda",
+    "opening": "Dalam kisah ini Anda lahir berkali-kali, selalu bersama manik biru yang sama. Enam kehidupan Anda pilih sendiri. Kehidupan ketujuh, yang terselip di antaranya, dipilih oleh poin.",
+    "seventh": "Kehidupan ketujuh, dipilih oleh poin",
+    "turnHeading": "Pilihan yang paling berbeda dari kehidupan ini",
+    "endHeading": "Akhir kisah",
+    "secondHeading": "Kehidupan di urutan kedua",
+    "scoreHeading": "Lihat hitungan poinnya",
+    "total": "Jumlah",
+    "clear": "Selisih poin dengan kehidupan kedua cukup jauh. Enam pilihan Anda jelas mengarah ke satu kehidupan.",
+    "close": "Selisih poin dengan kehidupan kedua tipis. Satu adegan yang berbeda mungkin sudah menjadi kisah lain.",
+    "tie": "Ada lebih dari satu kehidupan dengan poin tertinggi. Penentunya adalah adegan terakhir saat poin mereka berbeda: yang mendapat lebih banyak di sana yang dipilih."
   }
 }

@@ -12,10 +12,10 @@
   "intro": {
     "eyebrow": "HISTOIRE FICTIVE · 6 SCÈNES",
     "title": "Voyage d'histoire de vie antérieure",
-    "subtitle": "Choisissez un chemin dans six scènes historiques fictives et recevez un rôle narratif.",
+    "subtitle": "Choisissez un chemin dans six scènes historiques fictives et lisez la courte histoire de vie antérieure que vos choix composent.",
     "boundaryTitle": "Limite de divertissement",
     "boundary": "Cette activité ne peut ni identifier une vie antérieure réelle ni récupérer des souvenirs. C'est une invitation fictive à réfléchir.",
-    "formula": "Règle publiée : chaque choix ajoute 3, 2 et 1 points à trois rôles. Le total le plus élevé gagne ; un ordre fixe départage.",
+    "formula": "Règle publiée : chaque choix ajoute 3, 2 et 1 points à trois rôles. Le total le plus élevé gagne. En cas d’égalité, on retient le rôle qui a reçu le plus de points dans la dernière scène où ils diffèrent.",
     "start": "Entrer dans les six scènes"
   },
   "journey": {
@@ -26,12 +26,14 @@
   "result": {
     "eyebrow": "HISTOIRE TERMINÉE",
     "title": "Votre rôle narratif fictif",
-    "summary": "{name} est le rôle produit par les six choix de cette partie.",
     "boundaryTitle": "Garder le résultat en contexte",
     "boundary": "Le rôle décrit uniquement vos choix dans cette activité. Ce n'est pas une preuve d'identité, de mémoire ou d'histoire.",
     "retry": "Voyager encore",
     "share": "Partager l'activité",
-    "copied": "Lien copié"
+    "copied": "Lien copié",
+    "save": "Enregistrer la carte",
+    "saved": "Carte enregistrée",
+    "saveFailed": "Impossible d’enregistrer la carte"
   },
   "related": {
     "title": "Continuer avec un autre divertissement",
@@ -45,31 +47,43 @@
   },
   "eras": {
     "egypt": {
-      "year": "3000 av. J.-C.",
+      "year": "2000 av. J.-C.",
       "title": "Égypte Ancienne",
       "scene": "Le clair de lune se déverse entre les colonnes de pierre d'un grand temple. La cérémonie de couronnement du Pharaon est sur le point de commencer. Des milliers de regards sont fixés sur vous.",
       "choiceAIcon": "🔥",
       "choiceA": "Diriger le rituel",
       "choiceBIcon": "📜",
-      "choiceB": "Consigner le savoir"
+      "choiceB": "Consigner le savoir",
+      "storyA": "Vous avez levé la torche devant le temple et dirigé le couronnement. Quand la perle bleue à votre poignet a brillé dans la flamme, le long cortège s’est mis en marche.",
+      "turnA": "La nuit d’Égypte où vous avez fait face à la foule au lieu de prendre des notes. Si vous aviez pris le papyrus, l’histoire aurait commencé bien plus doucement. La perle garde encore la suie de la torche.",
+      "storyB": "À l’ombre d’une colonne, vous avez noté sur un papyrus l’ordre de la cérémonie. Le rouleau terminé, vous l’avez noué d’un cordon orné d’une perle bleue.",
+      "turnB": "La nuit d’Égypte où vous avez écrit dans l’ombre au lieu de diriger la cérémonie. Si vous aviez pris la torche, toute une foule aurait eu les yeux sur vous dès la première scène. La perle garde encore une tache d’encre."
     },
     "medieval": {
       "year": "1200 ap. J.-C.",
       "title": "Europe Médiévale",
       "scene": "La brume s'accroche aux murs du château. Au loin, les trompettes de guerre retentissent, tandis que les roses fleurissent dans la cour. Le moment du choix est arrivé.",
       "choiceAIcon": "⚔️",
-      "choiceA": "Prendre l'epee",
+      "choiceA": "Prendre l'épée",
       "choiceBIcon": "🌿",
-      "choiceB": "Entretenir le jardin"
+      "choiceB": "Entretenir le jardin",
+      "storyA": "Au son des trompettes, vous avez pris l’épée et franchi la porte du château. Une vieille perle bleue achetée au marché pendait à la garde et tintait à chaque pas.",
+      "turnA": "Le matin de brume où vous avez choisi l’épée plutôt que le jardin. Dans la cour, c’est de la terre que vous auriez eue sur les mains. La perle garde encore un éclat, à force de heurter la garde.",
+      "storyB": "Les trompettes ont sonné, mais vous avez continué à soigner les roses et les herbes de la cour. Une perle bleue est sortie de terre, et vous l’avez accrochée à une branche de rosier.",
+      "turnB": "Le matin de brume où vous avez choisi le jardin plutôt que l’épée. En passant la porte, vous auriez manqué l’éclosion des roses. La perle garde encore la fine rayure d’une épine."
     },
     "renaissance": {
       "year": "1500 ap. J.-C.",
       "title": "Renaissance",
-      "scene": "Un atelier florentin est empli du parfum de la peinture. Par la fenêtre, les navires d'expédition se préparent à naviguer vers de nouveaux continents.",
+      "scene": "Un atelier florentin est empli du parfum de la peinture. Dans la rue, des marchands cherchent qui voudra financer les navires partant à la recherche de nouvelles routes.",
       "choiceAIcon": "🎨",
       "choiceA": "Créer de l'art",
       "choiceBIcon": "💰",
-      "choiceB": "Financer l'expédition"
+      "choiceB": "Financer l'expédition",
+      "storyA": "Dans un atelier de Florence, vous avez broyé des pigments jusque tard dans la nuit. Une perle bleue trouvée chez un antiquaire était posée à côté, et vous avez peint le ciel exactement de cette couleur.",
+      "turnA": "L’après-midi de Florence où vous avez pris le pinceau au lieu de financer un voyage. En signant, vous auriez compté les jours jusqu’au retour du navire. Il reste encore de la peinture dans le trou de la perle.",
+      "storyB": "À une table de Florence, vous avez signé pour financer un lointain voyage. Vous avez donné au capitaine une perle bleue pour lui porter chance ; des années plus tard, elle est revenue couverte de sel.",
+      "turnB": "L’après-midi de Florence où vous avez misé sur un voyage au lieu de prendre le pinceau. En choisissant le tableau, vous auriez gardé la mer sur la toile. La perle garde encore une trace blanche de sel."
     },
     "exploration": {
       "year": "1700 ap. J.-C.",
@@ -78,7 +92,11 @@
       "choiceAIcon": "⚓",
       "choiceA": "Prendre la mer",
       "choiceBIcon": "⭐",
-      "choiceB": "Cartographier les étoiles"
+      "choiceB": "Cartographier les étoiles",
+      "storyA": "Vous avez pris place à la proue du navire et regardé jusqu’à ce que le port disparaisse. La perle bleue roulait au gré des vagues dans la boîte de la boussole.",
+      "turnA": "Le matin au port où vous avez embarqué au lieu d’observer les étoiles. À l’observatoire, vous auriez lu le ciel plutôt que traversé la mer. La perle garde encore la rouille de la boîte de la boussole.",
+      "storyB": "Vous avez salué le navire depuis l’observatoire, puis noté les étoiles nuit après nuit. Sur votre carte du ciel, une perle bleue marquait celle qui n’avait pas encore de nom.",
+      "turnB": "La nuit où vous avez choisi l’observatoire plutôt que le navire. En prenant la mer, vous auriez laissé à quelqu’un d’autre cette étoile sans nom. La perle garde encore une goutte de cire."
     },
     "industrial": {
       "year": "1850 ap. J.-C.",
@@ -87,55 +105,108 @@
       "choiceAIcon": "⚙️",
       "choiceA": "Construire la machine",
       "choiceBIcon": "💚",
-      "choiceB": "Guérir les gens"
+      "choiceB": "Guérir les gens",
+      "storyA": "Dans une usine pleine de vapeur, vous avez assemblé une machine neuve. Le jour de la dernière vis, vous avez accroché une perle bleue près du manomètre et lancé la machine.",
+      "turnA": "Le jour où vous avez construit une machine au lieu de soigner les malades. Avec une trousse à la main, vous auriez guetté la toux plutôt que la vapeur. La perle est encore un peu graisseuse.",
+      "storyB": "Vous avez laissé l’usine de côté pour visiter les malades, maison après maison. À un enfant effrayé, vous avez confié la perle bleue, à rendre une fois la fièvre passée.",
+      "turnB": "Le jour où vous avez soigné les gens du village au lieu de construire une machine. À l’usine, vous n’auriez jamais rencontré l’enfant qui s’est endormi la perle à la main. Elle sent encore les herbes."
     },
     "modern": {
       "year": "1920 ap. J.-C.",
       "title": "Époque Moderne",
       "scene": "Le jazz emplit une nuit urbaine éblouissante. Les lumières du théâtre brillent, tandis que dans un café tranquille, quelqu'un écrit des mots qui changeront le monde.",
       "choiceAIcon": "🎭",
-      "choiceA": "Briller sur scene",
+      "choiceA": "Briller sur scène",
       "choiceBIcon": "✍️",
-      "choiceB": "Écrire dans la solitude"
+      "choiceB": "Écrire dans la solitude",
+      "storyA": "Vous avez joué sur la scène d’un théâtre, au son du jazz. Personne d’autre ne savait qu’une perle bleue était cousue dans votre costume.",
+      "turnA": "La nuit où vous avez choisi les projecteurs plutôt que l’écriture en solitaire. Au café, vous auriez entendu la plume et non les applaudissements. Un fil du costume est encore pris dans la perle.",
+      "storyB": "Chaque soir, vous écriviez dans le coin d’un café tranquille. Quand une phrase résistait, vous faisiez rouler une perle bleue sous vos doigts, et la perle a fini par devenir la première ligne de votre premier livre.",
+      "turnB": "La nuit où vous avez écrit loin de tous au lieu de jouer sur scène. Au théâtre, ces phrases seraient peut-être devenues des répliques. La perle garde encore une tache de café."
     }
   },
   "types": {
     "knight": {
       "name": "Commandant Chevalier",
-      "era": "Europe Médiévale (XIIe s.) · Normandie, France"
+      "era": "Europe Médiévale (XIIe s.) · Normandie, France",
+      "core": "Au cœur de cette vie, il y a l’épée que vous avez préférée au jardin en 1200. C’est devenu l’histoire de quelqu’un qui ne laisse pas la place dangereuse aux autres.",
+      "life": "Vous commandiez une troupe de chevaliers en Normandie. Au départ, vous chevauchiez en tête ; au retour, derrière tout le monde. La perle bleue, cadeau d’un pèlerin, était fixée à l’intérieur de l’armure.",
+      "ending": "Aujourd’hui, la perle bleue pend à la poignée d’une porte d’entrée. L’habitude laissée par cette vie : se retourner après avoir traversé la rue, pour voir si tout le monde a suivi.",
+      "second": "Cette histoire s’ouvre à la porte d’un château de Normandie. La perle est cachée dans l’armure, et vous chevauchez en tête."
     },
     "scholar": {
       "name": "Érudit Royal",
-      "era": "Égypte Ancienne (XVe s. av. J.-C.) · Thèbes"
+      "era": "Égypte Ancienne (XVe s. av. J.-C.) · Thèbes",
+      "core": "Prendre des notes, soigner le jardin, observer les étoiles, écrire dans la solitude : vous avez choisi au moins trois de ces quatre voies. C’est devenu l’histoire de quelqu’un qui regarde bien avant de se lancer.",
+      "life": "Vous étudiiez et écriviez au palais de Thèbes. Chaque année, vous notiez la hauteur du Nil et, si un chiffre était faux, vous le corrigiez même devant le roi. La perle bleue pendait à l’étui de vos pinceaux.",
+      "ending": "Aujourd’hui, la perle bleue pend au ruban d’un gros livre. L’habitude laissée par cette vie : vérifier encore une fois un chiffre qu’on aurait pu laisser passer.",
+      "second": "Cette histoire s’ouvre à l’aube, quand on mesure la hauteur du Nil. La perle pend à l’étui à pinceaux, et vous corrigez un seul chiffre."
     },
     "painter": {
       "name": "Peintre de la Renaissance",
-      "era": "Renaissance (XVe s.) · Florence, Italie"
+      "era": "Renaissance (XVe s.) · Florence, Italie",
+      "core": "Vous avez choisi la peinture à Florence et la scène en 1920. C’est devenu l’histoire de quelqu’un qui montre aux autres ce qu’il porte en lui.",
+      "life": "Vous peigniez à Florence. Vous passiez plus de temps sur les visages au coin d’une fresque que sur son héros. La perle bleue a fini dans le tableau, au cou d’un enfant.",
+      "ending": "Aujourd’hui, la perle bleue pend au coin d’un petit cadre. L’habitude laissée par cette vie : donner un nom à la couleur du ciel le soir.",
+      "second": "Cette histoire s’ouvre devant une fresque encore humide. La perle entre dans le tableau, et vous ajoutez un visage dans le coin."
     },
     "royal": {
       "name": "Monarque Sage",
-      "era": "Empire Byzantin (VIe s.) · Constantinople"
+      "era": "Empire Byzantin (VIe s.) · Constantinople",
+      "core": "Au cœur de cette vie, il y a la machine que vous avez décidé de construire en 1850. C’est devenu l’histoire de quelqu’un qui prend en main ce qui ne peut avancer qu’à plusieurs.",
+      "life": "Vous régniez à Constantinople, un règne qui n’existe que dans cette histoire. Avant de juger, vous écoutiez jusqu’au bout la voix contraire, en faisant rouler la perle bleue dans votre paume.",
+      "ending": "Aujourd’hui, la perle bleue est posée au milieu d’une table entourée de chaises. L’habitude laissée par cette vie : interroger d’abord la personne la plus discrète avant de décider.",
+      "second": "Cette histoire s’ouvre dans une grande salle du conseil à Constantinople. La perle roule dans votre paume, et vous écoutez jusqu’à la dernière personne."
     },
     "explorer": {
       "name": "Grand Explorateur",
-      "era": "Ère des Explorations (XVIe s.) · Lisbonne, Portugal"
+      "era": "Ère des Explorations (XVIe s.) · Lisbonne, Portugal",
+      "core": "En 1500, vous avez financé un lointain voyage ; en 1700, vous avez embarqué en personne. C’est devenu l’histoire de quelqu’un qui finit toujours par aller voir les lieux qui l’intriguent.",
+      "life": "Vous partiez de Lisbonne pour explorer. À chaque retour, vous effaciez de la carte une côte mal tracée et la dessiniez de nouveau. La perle bleue pendait au cordon de l’étui à cartes.",
+      "ending": "Aujourd’hui, la perle bleue pend à la fermeture d’un sac de voyage. L’habitude laissée par cette vie : faire parfois un détour par une ruelle, même quand on connaît le chemin.",
+      "second": "Cette histoire s’ouvre sur un quai de Lisbonne avant le lever du jour. La perle pend à l’étui à cartes, et votre doigt se pose sur la partie blanche."
     },
     "healer": {
       "name": "Guérisseur de la Forêt",
-      "era": "Ère Celtique (Ve s.) · Irlande/Écosse"
+      "era": "Ère Celtique (Ve s.) · Irlande/Écosse",
+      "core": "Au cœur de cette vie, il y a 1850, quand vous avez soigné des gens au lieu de construire une machine. C’est devenu l’histoire de quelqu’un qui voit d’abord la personne en face de lui.",
+      "life": "Vous viviez au bord de la forêt et soigniez les gens. Vous saviez quelle herbe poussait sous quel rocher, et vous vous leviez toujours quand on frappait la nuit. La perle bleue fermait votre sac de remèdes.",
+      "ending": "Aujourd’hui, la perle bleue pend à un pot de fleurs, près de la fenêtre de la cuisine. L’habitude laissée par cette vie : demander des nouvelles, puis attendre toute la réponse.",
+      "second": "Cette histoire s’ouvre dans une petite maison, en forêt, sous la pluie. La perle ferme le sac de remèdes, et vous vous levez quand on frappe dans la nuit."
     },
     "oracle": {
       "name": "Oracle du Temple",
-      "era": "Grèce Antique (Ve s. av. J.-C.) · Delphes"
+      "era": "Grèce Antique (Ve s. av. J.-C.) · Delphes",
+      "core": "Au cœur de cette vie, il y a 1920, quand vous avez préféré l’écriture à la scène. C’est devenu l’histoire de quelqu’un qui ne se presse pas de répondre et garde longtemps la question.",
+      "life": "Au temple de Delphes, vous receviez des gens venus de loin. Avant de transmettre une réponse, vous demandiez encore une fois ce qu’ils voulaient vraiment savoir. La perle bleue était le cadeau d’un voyageur.",
+      "ending": "Aujourd’hui, la perle bleue est nouée à une liasse de lettres dans un tiroir. L’habitude laissée par cette vie : respirer une fois avant de répondre.",
+      "second": "Cette histoire s’ouvre sur le sentier de montagne qui monte à Delphes. La perle arrive, cadeau d’une personne inconnue, et vous posez la question encore une fois."
     },
     "pirate": {
       "name": "Capitaine Pirate",
-      "era": "Âge d'Or de la Piraterie (XVIIe s.) · Caraïbes"
+      "era": "Âge d'Or de la Piraterie (XVIIe s.) · Caraïbes",
+      "core": "Au cœur de cette vie, il y a 1920, quand vous avez préféré la scène à l’écriture en solitaire. C’est devenu l’histoire de quelqu’un qui ne craint pas les regards et lance le mouvement.",
+      "life": "Vous commandiez un navire pirate dans les Caraïbes. Le cap se votait avec l’équipage, et vous vantiez moins vos trésors que vos évasions de justesse. La perle bleue était votre boucle d’oreille.",
+      "ending": "Aujourd’hui, la perle bleue tinte sur un porte-clés. L’habitude laissée par cette vie : dire « bon, je commence » quand tout le monde hésite.",
+      "second": "Cette histoire s’ouvre par un vote sur le pont, dans les Caraïbes. La perle se balance à votre oreille, et vous attendez que le vent tourne."
     }
   },
   "help": {
     "title": "Prolonger l’histoire",
     "p1": "Les six scènes vont de l’Égypte ancienne à des époques plus tardives et vous font choisir à chaque fois entre deux rôles. Prenez ce qui vous intéresserait, pas ce qui paraît noble. D’autres choix peuvent mener à une autre fin.",
     "p2": "Servez-vous du rôle obtenu comme d’un sujet d’écriture : donnez au personnage un nom, un souci et un ami, puis racontez en cinq lignes une journée ordinaire. En groupe, laissez d’abord les autres deviner vos choix."
+  },
+  "story": {
+    "heading": "L’histoire née de vos six choix",
+    "opening": "Dans cette histoire, vous naissez plusieurs fois, toujours avec la même perle bleue. Six de ces vies, c’est vous qui les avez choisies. La septième, glissée entre elles, a été choisie par les points.",
+    "seventh": "La septième vie, choisie par les points",
+    "turnHeading": "Le choix le plus éloigné de cette vie",
+    "endHeading": "La fin de l’histoire",
+    "secondHeading": "La vie arrivée deuxième",
+    "scoreHeading": "Voir le calcul des points",
+    "total": "Total",
+    "clear": "L’écart avec la deuxième vie est net. Vos six choix allaient clairement dans une direction.",
+    "close": "L’écart avec la deuxième vie est mince. Une seule scène différente aurait pu donner une autre histoire.",
+    "tie": "Plusieurs vies ont atteint le total le plus élevé. La dernière scène où leurs points différaient a tranché, en faveur de celle qui en avait reçu le plus."
   }
 }

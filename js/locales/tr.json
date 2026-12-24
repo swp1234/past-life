@@ -12,10 +12,10 @@
   "intro": {
     "eyebrow": "KURGUSAL HİKÂYE · 6 SAHNE",
     "title": "Geçmiş Yaşam Hikâyesi Yolculuğu",
-    "subtitle": "Altı kurgusal tarih sahnesinde yol seçin ve bir hikâye rolü alın.",
+    "subtitle": "Altı kurgusal tarih sahnesinde yolunuzu seçin, seçimlerinizden doğan kısa geçmiş yaşam hikâyesini okuyun.",
     "boundaryTitle": "Eğlence sınırı",
     "boundary": "Bu etkinlik gerçek bir geçmiş yaşamı belirleyemez veya anıları geri getiremez. Kurgusal bir düşünme aracıdır.",
-    "formula": "Açık kural: her seçim üç role 3, 2 ve 1 puan ekler. En yüksek toplam kazanır; eşitlikte sabit rol sırası kullanılır.",
+    "formula": "Açık kural: her seçim üç role 3, 2 ve 1 puan ekler. En yüksek toplam kazanır. Eşitlikte, puanların farklılaştığı son sahnede daha çok puan alan rol seçilir.",
     "start": "Altı sahneye gir"
   },
   "journey": {
@@ -26,12 +26,14 @@
   "result": {
     "eyebrow": "HİKÂYE TAMAMLANDI",
     "title": "Kurgusal hikâye rolünüz",
-    "summary": "{name}, bu turdaki altı seçimin ürettiği roldür.",
     "boundaryTitle": "Sonucu bağlamında tutun",
     "boundary": "Rol yalnızca bu etkinlikteki seçimlerinizi açıklar. Kimlik, anı veya tarih kanıtı değildir.",
     "retry": "Yeniden yolculuk et",
     "share": "Etkinliği paylaş",
-    "copied": "Bağlantı kopyalandı"
+    "copied": "Bağlantı kopyalandı",
+    "save": "Hikâye kartını kaydet",
+    "saved": "Kart kaydedildi",
+    "saveFailed": "Kart kaydedilemedi"
   },
   "related": {
     "title": "Başka bir eğlence etkinliği",
@@ -45,31 +47,43 @@
   },
   "eras": {
     "egypt": {
-      "year": "MO 3000",
+      "year": "MÖ 2000",
       "title": "Antik Mısır",
       "scene": "Ay ışığı büyük tapınağın taş sütunları arasında süzülüyor. Firavun'un tac giyme töreni başlamak üzere. Binlerce göz size çevrilmiş.",
       "choiceAIcon": "🔥",
       "choiceA": "Ritüele öncülük et",
       "choiceBIcon": "📜",
-      "choiceB": "Bilgiyi kaydet"
+      "choiceB": "Bilgiyi kaydet",
+      "storyA": "Tapınağın önünde meşaleyi kaldırıp taç giyme törenini yönettiniz. Bileğinizdeki mavi boncuk ateşte parlayınca uzun alay yürümeye başladı.",
+      "turnA": "Mısır’da, not tutmak yerine herkesin önünde durduğunuz gece. Elinizde papirüs olsaydı hikâye çok daha sessiz başlardı. Boncukta hâlâ meşalenin isi var.",
+      "storyB": "Bir sütunun gölgesine oturup törenin sırasını papirüse yazdınız. Biten ruloyu, ucunda mavi boncuk olan bir iple bağladınız.",
+      "turnB": "Mısır’da, töreni yönetmek yerine gölgede yazdığınız gece. Elinizde meşale olsaydı daha ilk sahnede koca bir kalabalık size bakardı. Boncukta hâlâ mürekkep lekesi var."
     },
     "medieval": {
       "year": "MS 1200",
       "title": "Ortaçağ Avrupa",
       "scene": "Sis kale duvarlarına yapışıyor. Uzaktan savaş borazanları çalıyor, avluda güller açmış. Seçim anı geldi.",
       "choiceAIcon": "⚔️",
-      "choiceA": "Kilici kaldır",
+      "choiceA": "Kılıcı kaldır",
       "choiceBIcon": "🌿",
-      "choiceB": "Bahçeyle ilgilen"
+      "choiceB": "Bahçeyle ilgilen",
+      "storyA": "Borazanlar çalınca kılıcı alıp kale kapısından çıktınız. Pazardan aldığınız eski mavi boncuk kabzada asılıydı ve her adımda tıkırdıyordu.",
+      "turnA": "Bahçe yerine kılıcı seçtiğiniz sisli sabah. Avluda kalsaydınız ellerinize toprak bulaşırdı. Boncukta hâlâ kabzaya çarpmaktan kalan bir çentik var.",
+      "storyB": "Borazanlar çaldı ama siz avluda, güllerin ve şifalı otların yanında kaldınız. Topraktan mavi bir boncuk çıktı, onu bir gül dalına astınız.",
+      "turnB": "Kılıç yerine bahçeyi seçtiğiniz sisli sabah. Kapıdan çıksaydınız güllerin açışını kaçırırdınız. Boncukta hâlâ bir dikenin bıraktığı ince çizik var."
     },
     "renaissance": {
       "year": "MS 1500",
       "title": "Rönesans",
-      "scene": "Floransa'daki atölye boya kokusuyla dolu. Pencereden keşif gemileri yeni kıtalara yelken açmaya hazırlanıyor.",
+      "scene": "Floransa’daki atölye boya kokusuyla dolu. Pencerenin önündeki sokakta tüccarlar, yeni deniz yolları arayacak gemilere para verecek kişiler arıyor.",
       "choiceAIcon": "🎨",
       "choiceA": "Sanat yarat",
       "choiceBIcon": "💰",
-      "choiceB": "Kesfı finanse et"
+      "choiceB": "Keşfi finanse et",
+      "storyA": "Floransa’daki bir atölyede gece geç saatlere kadar boya ezdiniz. Yanınızda bir antikacıdan aldığınız mavi boncuk duruyordu, resimdeki göğü tam o renge boyadınız.",
+      "turnA": "Floransa’da, bir sefere para vermek yerine fırçayı aldığınız öğleden sonra. İmzayı atsaydınız geminin döneceği günü sayardınız. Boncuğun deliğinde hâlâ boya var.",
+      "storyB": "Floransa’da bir masada imzayı atıp uzak bir seferin parasını verdiniz. Uğur getirsin diye kaptana verdiğiniz mavi boncuk, yıllar sonra tuz içinde geri döndü.",
+      "turnB": "Floransa’da, fırçayı almak yerine bir sefere para yatırdığınız öğleden sonra. Resmi seçseydiniz deniz tuvalde kalırdı. Boncukta hâlâ beyaz bir tuz izi var."
     },
     "exploration": {
       "year": "MS 1700",
@@ -78,7 +92,11 @@
       "choiceAIcon": "⚓",
       "choiceA": "Yelken aç",
       "choiceBIcon": "⭐",
-      "choiceB": "Yıldızları haritalandır"
+      "choiceB": "Yıldızları haritalandır",
+      "storyA": "Gemiye binip liman gözden kaybolana kadar pruvada durdunuz. Mavi boncuk, pusula kutusunun içinde dalgalarla yuvarlanıp durdu.",
+      "turnA": "Yıldızlara bakmak yerine gemiye bindiğiniz liman sabahı. Gözlemevinde kalsaydınız denizi aşmak yerine göğü okurdunuz. Boncukta hâlâ pusula kutusunun pası var.",
+      "storyB": "Gemiyi uğurlayıp gözlemevinde kaldınız ve geceler boyu yıldızları not ettiniz. Gök haritanızda henüz adı olmayan yıldızın üstünde mavi bir boncuk dururdu.",
+      "turnB": "Gemiye binmek yerine gözlemevinde kaldığınız gece. Yelken açsaydınız o adsız yıldızı başkası not ederdi. Boncukta hâlâ bir damla mum var."
     },
     "industrial": {
       "year": "MS 1850",
@@ -87,7 +105,11 @@
       "choiceAIcon": "⚙️",
       "choiceA": "Makine yap",
       "choiceBIcon": "💚",
-      "choiceB": "İnsanları iyileştir"
+      "choiceB": "İnsanları iyileştir",
+      "storyA": "Buharla dolu bir fabrikada yeni bir makine kurdunuz. Son vidayı sıktığınız gün basınç göstergesinin yanına mavi bir boncuk asıp makineyi ilk kez çalıştırdınız.",
+      "turnA": "Hastalara bakmak yerine makine yaptığınız fabrika günü. Elinizde doktor çantası olsaydı buharı değil öksürükleri dinlerdiniz. Boncuk hâlâ biraz yağlı.",
+      "storyB": "Fabrikaya gitmediniz, ev ev dolaşıp hastaları ziyaret ettiniz. Korkan bir çocuğun avucuna mavi boncuğu bıraktınız ve iyileşince geri vermesini istediniz.",
+      "turnB": "Makine yapmak yerine insanlara baktığınız köy günü. Fabrikaya gitseydiniz avucunda boncukla uyuyan çocukla hiç karşılaşmazdınız. Boncuk hâlâ ot kokuyor."
     },
     "modern": {
       "year": "MS 1920",
@@ -96,46 +118,95 @@
       "choiceAIcon": "🎭",
       "choiceA": "Sahnede parla",
       "choiceBIcon": "✍️",
-      "choiceB": "Yalnızlıkta yaz"
+      "choiceB": "Yalnızlıkta yaz",
+      "storyA": "Caz çalarken bir tiyatronun sahnesine çıktınız. Kostümün içine mavi bir boncuk dikili olduğunu sizden başka kimse bilmiyordu.",
+      "turnA": "Tek başınıza yazmak yerine ışıkların altında durduğunuz gece. Kafeye gitseydiniz alkış değil kalem sesi duyardınız. Boncuğa hâlâ kostümden bir iplik takılı.",
+      "storyB": "Her gece sakin bir kafenin köşesinde yazdınız. Cümle tıkanınca mavi boncuğu parmak ucunuzda çevirdiniz, sonunda o boncuk ilk kitabınızın ilk satırı oldu.",
+      "turnB": "Sahneye çıkmak yerine tek başınıza yazdığınız gece. Tiyatroya gitseydiniz o cümleler belki replik olurdu. Boncukta hâlâ kahve lekesi var."
     }
   },
   "types": {
     "knight": {
       "name": "Şövalye Komutan",
-      "era": "Ortaçağ Avrupa (XII. yy) · Normandiya, Fransa"
+      "era": "Ortaçağ Avrupa (XII. yy) · Normandiya, Fransa",
+      "core": "Bu yaşamın merkezinde 1200 yılında bahçe yerine seçtiğiniz kılıç var. Tehlikeli yeri başkasına bırakmamanın hikâyesi oldu.",
+      "life": "Normandiya’da bir grup şövalyeye komuta ediyordunuz. Kaleden çıkarken en önde, dönerken en arkadaydınız. Bir hacının armağanı olan mavi boncuk zırhınızın içine iliştirilmişti.",
+      "ending": "Mavi boncuk şimdi bir evin kapı kolunda asılı. Bu yaşamdan kalan alışkanlık: karşıya geçtikten sonra dönüp herkes geçti mi diye bakmak.",
+      "second": "O hikâye Normandiya’da bir kale kapısında açılıyor. Boncuk zırhın içinde saklı, siz en önde at sürüyorsunuz."
     },
     "scholar": {
       "name": "Kraliyet Bilgini",
-      "era": "Antik Mısır (MÖ XV. yy) · Teb"
+      "era": "Antik Mısır (MÖ XV. yy) · Teb",
+      "core": "Not tutmak, bahçeye bakmak, yıldızları gözlemek, tek başına yazmak: bu dördünden en az üçünü seçtiniz. Atılmadan önce iyice bakıp not almanın hikâyesi oldu.",
+      "life": "Teb’deki sarayın bilginiydiniz. Her yıl Nil’in ne kadar yükseldiğini yazar, yanlış bir sayı bulunca kralın önünde bile düzeltirdiniz. Mavi boncuk fırça kutunuzda asılıydı.",
+      "ending": "Mavi boncuk şimdi kalın bir kitabın ayraç kurdelesinde asılı. Bu yaşamdan kalan alışkanlık: geçip gidilebilecek bir sayıyı bir kez daha kontrol etmek.",
+      "second": "O hikâye Nil’in yüksekliği ölçülürken, şafakta açılıyor. Boncuk fırça kutusunda asılı, siz tek bir sayıyı düzeltiyorsunuz."
     },
     "painter": {
       "name": "Rönesans Ressamı",
-      "era": "Rönesans (XV. yy) · Floransa, İtalya"
+      "era": "Rönesans (XV. yy) · Floransa, İtalya",
+      "core": "Floransa’da resmi, 1920’de sahneyi seçtiniz. İçindekini dışarı çıkarıp başkalarına göstermenin hikâyesi oldu.",
+      "life": "Floransa’da ressamdınız. Bir freskin kahramanından çok, köşesinde duran insanların yüzlerine zaman ayırırdınız. Mavi boncuk da resme girdi ve bir çocuğun kolyesi oldu.",
+      "ending": "Mavi boncuk şimdi küçük bir çerçevenin köşesinde asılı. Bu yaşamdan kalan alışkanlık: akşam göğünün rengine bir ad vermek.",
+      "second": "O hikâye henüz kurumamış bir freskin önünde açılıyor. Boncuk resme giriyor, siz köşeye bir yüz daha ekliyorsunuz."
     },
     "royal": {
       "name": "Bilge Hükümdar",
-      "era": "Bizans İmparatorluğu (VI. yy) · Konstantinopolis"
+      "era": "Bizans İmparatorluğu (VI. yy) · Konstantinopolis",
+      "core": "Bu yaşamın merkezinde 1850’de yapmaya karar verdiğiniz makine var. Ancak birlikte yürüyen büyük işleri üstlenmenin hikâyesi oldu.",
+      "life": "Konstantinopolis’te hüküm sürüyordunuz, yalnızca bu hikâyede var olan bir hükümdardınız. Karar vermeden önce karşı çıkanı sonuna kadar dinler, o sırada mavi boncuğu avucunuzda çevirirdiniz.",
+      "ending": "Mavi boncuk şimdi çok sandalyeli bir masanın ortasında duruyor. Bu yaşamdan kalan alışkanlık: karar vermeden önce en sessiz kişiye sormak.",
+      "second": "O hikâye Konstantinopolis’te geniş bir meclis salonunda açılıyor. Boncuk avucunuzda dönüyor, siz son kişiyi de dinliyorsunuz."
     },
     "explorer": {
-      "name": "Büyük Kaşif",
-      "era": "Keşifler Çağı (XVI. yy) · Lizbon, Portekiz"
+      "name": "Büyük Kâşif",
+      "era": "Keşifler Çağı (XVI. yy) · Lizbon, Portekiz",
+      "core": "1500’de uzak bir seferin parasını verdiniz, 1700’de gemiye kendiniz bindiniz. Merak edilen yeri sonunda gidip görmenin hikâyesi oldu.",
+      "life": "Lizbon’dan denize açılan bir kâşiftiniz. Her dönüşünüzde haritadaki yanlış kıyı çizgisini silip yeniden çizerdiniz. Mavi boncuk harita kutusunun ipinde asılıydı.",
+      "ending": "Mavi boncuk şimdi bir yolculuk çantasının fermuarında asılı. Bu yaşamdan kalan alışkanlık: yolu bilse de ara sıra başka bir sokağa sapmak.",
+      "second": "O hikâye gün doğmadan Lizbon rıhtımında açılıyor. Boncuk harita kutusunda asılı, parmağınız haritanın boş yerinde duruyor."
     },
     "healer": {
       "name": "Orman Şifacısı",
-      "era": "Kelt Dönemi (V. yy) · İrlanda/İskoçya"
+      "era": "Kelt Dönemi (V. yy) · İrlanda/İskoçya",
+      "core": "Bu yaşamın merkezinde, makine yapmak yerine insanlara baktığınız 1850 yılı var. Büyük planlardan önce karşındaki insanı görmenin hikâyesi oldu.",
+      "life": "Ormanın kıyısında yaşayan bir şifacıydınız. Hangi otun hangi kayanın altında bittiğini bilir, gece kapı çalınınca mutlaka kalkardınız. Mavi boncuk ilaç kesenizin düğmesiydi.",
+      "ending": "Mavi boncuk şimdi mutfak penceresindeki bir saksıda asılı. Bu yaşamdan kalan alışkanlık: hâl hatır sorup yanıtı sonuna kadar beklemek.",
+      "second": "O hikâye yağmurlu bir ormandaki küçük evde açılıyor. Boncuk ilaç kesesini kapatıyor, siz gece çalınan kapıya kalkıyorsunuz."
     },
     "oracle": {
       "name": "Tapınak Kâhini",
-      "era": "Antik Yunanistan (MÖ V. yy) · Delphi"
+      "era": "Antik Yunanistan (MÖ V. yy) · Delphi",
+      "core": "Bu yaşamın merkezinde, sahneye çıkmak yerine tek başınıza yazdığınız 1920 yılı var. Yanıt için acele etmeyip soruyla biraz daha kalmanın hikâyesi oldu.",
+      "life": "Delphi’deki tapınakta uzaktan gelenleri karşılardınız. Yanıtı iletmeden önce gerçekten neyi öğrenmek istediklerini bir kez daha sorardınız. Mavi boncuk, bir yolcunun bıraktığı armağandı.",
+      "ending": "Mavi boncuk şimdi çekmecedeki bir deste mektuba bağlı. Bu yaşamdan kalan alışkanlık: yanıt vermeden önce bir nefes almak.",
+      "second": "O hikâye Delphi’ye çıkan dağ yolunda açılıyor. Boncuk tanımadığınız bir konuğun armağanı olarak geliyor, siz soruyu bir kez daha soruyorsunuz."
     },
     "pirate": {
       "name": "Korsan Kaptan",
-      "era": "Korsanlığın Altın Çağı (XVII. yy) · Karayipler"
+      "era": "Korsanlığın Altın Çağı (XVII. yy) · Karayipler",
+      "core": "Bu yaşamın merkezinde, tek başınıza yazmak yerine sahneyi seçtiğiniz 1920 yılı var. Göz önünde olmaktan çekinmeyip ilk adımı atmanın hikâyesi oldu.",
+      "life": "Karayipler’de bir korsan gemisinin kaptanıydınız. Rotayı mürettebatın oyu belirlerdi, siz de hazineden çok kıl payı kaçışlarla övünürdünüz. Mavi boncuk küpenizdi.",
+      "ending": "Mavi boncuk şimdi bir anahtarlıkta şıngırdıyor. Bu yaşamdan kalan alışkanlık: herkes duraksayınca “tamam, ben başlıyorum” demek.",
+      "second": "O hikâye Karayipler’de, güvertedeki bir oylamayla açılıyor. Boncuk kulağınızda sallanıyor, siz rüzgârın dönmesini bekliyorsunuz."
     }
   },
   "help": {
     "title": "Hikâyeden daha çok keyif almak",
     "p1": "Altı sahne Eski Mısır’dan sonraki çağlara uzanır ve her birinde iki rolden birini seçersiniz. Kulağa soylu geleni değil, yapmayı ilginç bulduğunuzu seçin. Farklı seçimler farklı bir sona götürebilir.",
     "p2": "Çıkan rolü bir yazı konusu yapın: karaktere bir ad, bir endişe ve bir arkadaş verin, sıradan bir gününü beş satırda anlatın. Kalabalıkta, önce başkaları seçimlerinizi tahmin etsin."
+  },
+  "story": {
+    "heading": "Altı seçiminizin kurduğu hikâye",
+    "opening": "Bu hikâyede tekrar tekrar doğuyorsunuz ve yanınızda hep aynı mavi boncuk var. Altı yaşamı siz seçtiniz. Aralarına sıkışan yedincisini ise puanlar seçti.",
+    "seventh": "Puanların seçtiği yedinci yaşam",
+    "turnHeading": "Bu yaşama en az benzeyen seçim",
+    "endHeading": "Hikâyenin sonu",
+    "secondHeading": "İkinci sıradaki yaşam",
+    "scoreHeading": "Puanların nasıl toplandığını gör",
+    "total": "Toplam",
+    "clear": "İkinci yaşamla arada rahat bir puan farkı var. Altı seçiminiz açıkça tek bir yöne işaret etti.",
+    "close": "İkinci yaşamla puan farkı az. Tek bir sahne farklı olsaydı ortaya başka bir hikâye çıkabilirdi.",
+    "tie": "En yüksek puana birden fazla yaşam ulaştı. Puanlarının ayrıldığı son sahneye baktık ve orada daha çok puan alanı seçtik."
   }
 }

@@ -16,7 +16,7 @@
   <script>(function(){var q=new URLSearchParams(location.search),langs=new Set(['ko','en','ja','es','pt','zh','id','tr','de','fr','hi','ru']),sources=new Set(['en_past_life_guide']);var c=new URLSearchParams(),l=q.get('lang'),s=q.get('source');if(langs.has(l))c.set('lang',l);if(sources.has(s))c.set('source',s);var search=c.toString()?'?'+c:'';if(location.search!==search||location.hash)history.replaceState(null,'',location.pathname+search)})();</script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-J8GSWM40TV');</script>
-  <link rel="manifest" href="/past-life/manifest.json"><link rel="stylesheet" href="/past-life/css/style.css"><meta name="theme-color" content="#2B1420">
+  <link rel="manifest" href="/past-life/manifest.json"><link rel="stylesheet" href="/past-life/css/style.css?v=20261225"><meta name="theme-color" content="#2B1420">
   <link rel="stylesheet" id="dopabrain-theme-d-css" href="/portal/css/theme-d.css?v=20261223c">
   <link rel="stylesheet" id="dopabrain-domains-css" href="/portal/css/domains.css?v=20261224">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gowun+Batang:wght@700&family=Jua&family=Nanum+Myeongjo:wght@800&family=Gowun+Dodum&display=swap" media="print" onload="this.media='all'">
@@ -30,9 +30,9 @@
     <section class="screen active dx-intro" id="intro">
       <div class="dx-stage" aria-hidden="true"><img class="dx-char" src="/portal/img/domains/fortune/past-life.svg" alt="" width="240" height="180"></div><p class="eyebrow" data-i18n="intro.eyebrow">FICTIONAL STORY · 6 SCENES</p>
       <h1 data-i18n="intro.title">Past Life Story Journey</h1>
-      <p class="lead" data-i18n="intro.subtitle">Choose a path through six fictional historical scenes and receive one story role.</p>
+      <p class="lead" data-i18n="intro.subtitle">Choose a path through six fictional historical scenes and read the short past-life story your choices make.</p>
       <div class="boundary"><strong data-i18n="intro.boundaryTitle">Entertainment boundary</strong><p data-i18n="intro.boundary">This activity cannot identify a real past life or recover memories. It is a fictional reflection prompt.</p></div>
-      <p class="formula" data-i18n="intro.formula">Published rule: each choice adds 3, 2 and 1 points to three story roles. The highest total wins; a fixed role order breaks ties.</p>
+      <p class="formula" data-i18n="intro.formula">Published rule: each choice adds 3, 2 and 1 points to three story roles. The highest total wins. In a tie, the role that earned more in the last scene where the tied roles differ is chosen.</p>
       <button class="primary" id="start" data-i18n="intro.start">Enter the six scenes</button>
     <section class="db-help" aria-labelledby="help-title"><h2 id="help-title" data-i18n="help.title">Making more of the story</h2><p data-i18n="help.p1">The six scenes move from ancient Egypt to later eras, and each asks you to choose between two roles. Pick what you would find interesting to do, not what sounds noble. Different choices on a second run lead to a different ending.</p><p data-i18n="help.p2">Treat the role you receive as a writing prompt. Give the character a name, one worry and one friend, and write five lines about an ordinary day. It also works well as a party game: let others guess your choices first.</p></section>
 </section>
@@ -44,13 +44,22 @@
     </section>
     <section class="screen" id="result">
       <p class="eyebrow" data-i18n="result.eyebrow">STORY COMPLETE</p><h2 data-i18n="result.title">Your fictional story role</h2>
-      <div class="role"><strong id="role-name"></strong><span id="role-setting"></span></div><p id="result-summary"></p>
+      <div class="role"><strong id="role-name"></strong><span id="role-setting"></span></div>
+      <div class="reading" data-answer-reading>
+        <p id="result-summary"></p><p id="result-level"></p>
+        <h3 data-i18n="story.heading">The story your six choices made</h3><p class="opening" data-i18n="story.opening">In this story you are born again and again, always with the same blue bead. You picked six of the lives yourself. The seventh, tucked in between, was picked by your points.</p>
+        <ol id="story"></ol>
+        <h3 data-i18n="story.turnHeading">The choice least like this life</h3><div class="turn" id="turn"></div>
+        <h3 data-i18n="story.endHeading">How the story ends</h3><p id="ending"></p>
+        <h3 data-i18n="story.secondHeading">The life that came second</h3><p><strong id="second-name"></strong></p><p id="second-text"></p>
+        <details id="score"><summary data-i18n="story.scoreHeading">See how the points added up</summary><ul id="score-list"></ul></details>
+      </div>
       <div class="boundary"><strong data-i18n="result.boundaryTitle">Keep the result in context</strong><p data-i18n="result.boundary">The role describes only your choices in this activity. It is not evidence about identity, memory or history.</p></div>
-      <div class="actions"><button class="primary" id="retry" data-i18n="result.retry">Travel again</button><button class="secondary" id="share" data-i18n="result.share">Share the activity</button></div>
+      <div class="actions"><button class="primary" id="save" data-i18n="result.save">Save the story card</button><button class="secondary" id="retry" data-i18n="result.retry">Travel again</button><button class="secondary" id="share" data-i18n="result.share">Share the activity</button></div>
       <section class="related"><h3 data-i18n="related.title">Continue with another entertainment activity</h3><div class="related-grid"><a data-target-slug="soul-age" href="/soul-age/?lang=en"><strong data-i18n="related.soulAge">Soul Age</strong></a><a data-target-slug="daily-tarot" href="/daily-tarot/?lang=en"><strong data-i18n="related.tarot">Daily Tarot</strong></a><a data-target-slug="animal-personality" href="/animal-personality/?lang=en"><strong data-i18n="related.animal">Animal Story</strong></a></div></section>
     </section>
   </main>
   <footer><a href="/portal/" data-i18n="common.back">DopaBrain activities</a><span>© 2026 DopaBrain</span></footer>
-  <script src="/past-life/js/i18n.js" defer></script><script src="/past-life/js/app.js" defer></script>
+  <script src="/past-life/js/i18n.js?v=20261225" defer></script><script src="/past-life/js/app.js?v=20261225" defer></script>
 </body>
 </html>

@@ -12,10 +12,10 @@
   "intro": {
     "eyebrow": "FICTIONAL STORY · 6 SCENES",
     "title": "Past Life Story Journey",
-    "subtitle": "Choose a path through six fictional historical scenes and receive one story role.",
+    "subtitle": "Choose a path through six fictional historical scenes and read the short past-life story your choices make.",
     "boundaryTitle": "Entertainment boundary",
     "boundary": "This activity cannot identify a real past life or recover memories. It is a fictional reflection prompt.",
-    "formula": "Published rule: each choice adds 3, 2 and 1 points to three story roles. The highest total wins; a fixed role order breaks ties.",
+    "formula": "Published rule: each choice adds 3, 2 and 1 points to three story roles. The highest total wins. In a tie, the role that earned more in the last scene where the tied roles differ is chosen.",
     "start": "Enter the six scenes"
   },
   "journey": {
@@ -26,12 +26,14 @@
   "result": {
     "eyebrow": "STORY COMPLETE",
     "title": "Your fictional story role",
-    "summary": "{name} is the role produced by this run's six choices.",
     "boundaryTitle": "Keep the result in context",
     "boundary": "The role describes only your choices in this activity. It is not evidence about identity, memory or history.",
     "retry": "Travel again",
     "share": "Share the activity",
-    "copied": "Link copied"
+    "copied": "Link copied",
+    "save": "Save the story card",
+    "saved": "Card saved",
+    "saveFailed": "The card could not be saved"
   },
   "related": {
     "title": "Continue with another entertainment activity",
@@ -45,13 +47,17 @@
   },
   "eras": {
     "egypt": {
-      "year": "3000 BC",
+      "year": "2000 BC",
       "title": "Ancient Egypt",
       "scene": "Moonlight pours between the stone pillars of a great temple. The Pharaoh's coronation ceremony is about to begin. Thousands of eyes are fixed on you.",
       "choiceAIcon": "🔥",
       "choiceA": "Lead the ritual",
       "choiceBIcon": "📜",
-      "choiceB": "Record the knowledge"
+      "choiceB": "Record the knowledge",
+      "storyA": "You held the torch in front of the temple and led the coronation. When the blue bead on your wrist caught the light, the long procession knew it was time to move.",
+      "turnA": "The night in Egypt when you stood before everyone instead of writing it all down. Had you picked up the papyrus, the story would have started far more quietly. The bead still carries soot from the torch.",
+      "storyB": "You sat in the shade of a pillar and wrote down the order of the ceremony on papyrus. You tied the finished scroll with a cord strung with a blue bead.",
+      "turnB": "The night in Egypt when you wrote in the shade instead of leading the ceremony. Had you taken the torch, a whole crowd would have looked up at you from the first scene. The bead still carries a stain of ink."
     },
     "medieval": {
       "year": "1200 AD",
@@ -60,16 +66,24 @@
       "choiceAIcon": "⚔️",
       "choiceA": "Take up the sword",
       "choiceBIcon": "🌿",
-      "choiceB": "Tend the garden"
+      "choiceB": "Tend the garden",
+      "storyA": "When the trumpets sounded, you took a sword and went out through the gate. An old blue bead from the market hung on the hilt and clicked with every step.",
+      "turnA": "The misty morning when you chose the sword over the garden. Had you stayed in the courtyard, there would have been soil on your hands instead. The bead is still chipped from knocking against the hilt.",
+      "storyB": "The trumpets sounded, but you stayed in the courtyard with the roses and the herbs. A blue bead turned up in the soil, and you hung it on a rose branch.",
+      "turnB": "The misty morning when you chose the garden over the sword. Had you gone out through the gate, you would have missed the roses opening. The bead still shows a fine scratch from a thorn."
     },
     "renaissance": {
       "year": "1500 AD",
       "title": "Renaissance",
-      "scene": "A Florentine workshop fills with the scent of paint. Through the window, expedition ships prepare to sail toward new continents.",
+      "scene": "A Florentine workshop fills with the scent of paint. In the street outside, merchants are looking for people to pay for ships that will search for new sea routes.",
       "choiceAIcon": "🎨",
       "choiceA": "Create art",
       "choiceBIcon": "💰",
-      "choiceB": "Fund the expedition"
+      "choiceB": "Fund the expedition",
+      "storyA": "You ground pigments in a Florentine workshop until late at night. Beside you lay a blue bead from an antiques dealer, and you painted the sky in exactly that color.",
+      "turnA": "The afternoon in Florence when you picked up a brush instead of paying for a voyage. Had you signed, you would have counted the days until the ship came home. There is still paint in the hole of the bead.",
+      "storyB": "At a table in Florence you signed your name and paid for a distant voyage. You gave the captain a blue bead for luck, and years later it came back crusted with salt.",
+      "turnB": "The afternoon in Florence when you put money on a voyage instead of picking up a brush. Had you chosen the painting, the sea would have stayed on the canvas. The bead still has a white trace of salt."
     },
     "exploration": {
       "year": "1700 AD",
@@ -78,7 +92,11 @@
       "choiceAIcon": "⚓",
       "choiceA": "Set sail",
       "choiceBIcon": "⭐",
-      "choiceB": "Map the stars"
+      "choiceB": "Map the stars",
+      "storyA": "You boarded the ship and stood at the bow until the harbor was out of sight. The blue bead rolled around in the compass box with every wave.",
+      "turnA": "The morning at the harbor when you boarded the ship instead of watching the stars. Had you stayed, you would have read the sky rather than crossed the sea. The bead still carries rust from the compass box.",
+      "storyB": "You waved the ship goodbye and stayed at the observatory, noting the stars night after night. On your star map, a blue bead marked the one that still had no name.",
+      "turnB": "The night you stayed at the observatory instead of boarding the ship. Had you sailed, someone else would have written down that nameless star. The bead still has a drop of candle wax on it."
     },
     "industrial": {
       "year": "1850 AD",
@@ -87,7 +105,11 @@
       "choiceAIcon": "⚙️",
       "choiceA": "Build the machine",
       "choiceBIcon": "💚",
-      "choiceB": "Heal the people"
+      "choiceB": "Heal the people",
+      "storyA": "In a factory full of steam you put together a new machine. On the day you tightened the last screw, you hung a blue bead by the pressure gauge and started it up.",
+      "turnA": "The day at the factory when you built a machine instead of caring for the sick. With a doctor's bag in your hand, you would have listened for coughs instead of steam. The bead is still a little greasy.",
+      "storyB": "You passed the factory by and went from house to house, visiting the sick. You let a frightened child hold the blue bead and asked for it back once the fever was gone.",
+      "turnB": "The day in the village when you cared for people instead of building a machine. At the factory, you would never have met the child who fell asleep holding the bead. It still smells faintly of herbs."
     },
     "modern": {
       "year": "1920 AD",
@@ -96,46 +118,95 @@
       "choiceAIcon": "🎭",
       "choiceA": "Perform on stage",
       "choiceBIcon": "✍️",
-      "choiceB": "Write in solitude"
+      "choiceB": "Write in solitude",
+      "storyA": "You stepped onto a theater stage while the band played jazz. Nobody else knew there was a blue bead sewn inside your costume.",
+      "turnA": "The night you stood in the lights instead of writing alone. In the cafe, you would have heard a pen scratching instead of applause. A thread from the costume is still caught in the bead.",
+      "storyB": "You wrote every night in the corner of a quiet cafe. Whenever a sentence got stuck you rolled a blue bead under your fingertips, until the bead became the first line of your first book.",
+      "turnB": "The night you wrote alone instead of going on stage. At the theater, those sentences might have become lines for an actor. The bead still has a coffee stain."
     }
   },
   "types": {
     "knight": {
       "name": "Knight Commander",
-      "era": "Medieval Europe (12th c.) · Normandy, France"
+      "era": "Medieval Europe (12th c.) · Normandy, France",
+      "core": "At the heart of this life is the sword you chose over the garden in 1200. It became a story about not leaving the dangerous spot to someone else.",
+      "life": "You commanded a band of knights in Normandy. You rode out first and came home last. The blue bead, a pilgrim's gift, was fastened inside your armor.",
+      "ending": "Today the blue bead hangs on somebody's front door handle. The habit this life left behind: looking back after crossing the street to see that everyone made it.",
+      "second": "That story opens at a castle gate in Normandy. The bead is hidden inside your armor, and you ride at the front."
     },
     "scholar": {
       "name": "Royal Scholar",
-      "era": "Ancient Egypt (15th c. BC) · Thebes, Egypt"
+      "era": "Ancient Egypt (15th c. BC) · Thebes, Egypt",
+      "core": "Recording, gardening, mapping stars, writing alone: you chose at least three of these four. It became a story about looking closely and writing things down before jumping in.",
+      "life": "You were a scholar at the palace in Thebes. Every year you recorded how high the Nile had risen, and when you found a wrong number you corrected it, even in front of the king. The blue bead hung from your brush case.",
+      "ending": "Today the blue bead hangs at the end of a ribbon bookmark in a thick book. The habit this life left behind: checking once more a number you could have let go.",
+      "second": "That story opens at dawn, measuring the height of the Nile. The bead hangs from a brush case, and you correct a single number."
     },
     "painter": {
       "name": "Renaissance Painter",
-      "era": "Renaissance (15th c.) · Florence, Italy"
+      "era": "Renaissance (15th c.) · Florence, Italy",
+      "core": "You chose painting in Florence and the stage in 1920. It became a story about bringing out what is inside and letting others see it.",
+      "life": "You were a painter in Florence. You spent longer on the faces in the corner of a fresco than on its hero. The blue bead ended up in the picture, as a child's necklace.",
+      "ending": "Today the blue bead hangs on the corner of a small picture frame. The habit this life left behind: giving a name to the color of the evening sky.",
+      "second": "That story opens in front of a fresco that is still wet. The bead slips into the picture, and you add one more face in the corner."
     },
     "royal": {
       "name": "Wise Monarch",
-      "era": "Byzantine Empire (6th c.) · Constantinople"
+      "era": "Byzantine Empire (6th c.) · Constantinople",
+      "core": "At the heart of this life is the machine you decided to build in 1850. It became a story about taking charge of big things that many people have to move together.",
+      "life": "You ruled in Constantinople, a monarch who exists only in this story. Before giving judgment you heard out the adviser who disagreed, rolling the blue bead in your palm all the while.",
+      "ending": "Today the blue bead sits in the middle of a table with many chairs. The habit this life left behind: asking the quietest person first, before anything is decided.",
+      "second": "That story opens in a great council hall in Constantinople. The bead turns in your palm, and you listen until the last person has spoken."
     },
     "explorer": {
       "name": "Great Explorer",
-      "era": "Age of Exploration (16th c.) · Lisbon, Portugal"
+      "era": "Age of Exploration (16th c.) · Lisbon, Portugal",
+      "core": "In 1500 you paid for a distant voyage, and in 1700 you boarded the ship yourself. It became a story about going to see the places you wonder about.",
+      "life": "You were an explorer sailing out of Lisbon. Each time you came home, you erased a wrong coastline from the map and drew it again. The blue bead hung from the cord of your map case.",
+      "ending": "Today the blue bead hangs from the zipper of a travel bag. The habit this life left behind: taking a side street now and then, even when you know the way.",
+      "second": "That story opens on a dock in Lisbon before sunrise. The bead hangs from a map case, and your finger rests on the blank part of the map."
     },
     "healer": {
       "name": "Forest Healer",
-      "era": "Celtic Era (5th c.) · Ireland / Scotland"
+      "era": "Celtic Era (5th c.) · Ireland / Scotland",
+      "core": "At the heart of this life is 1850, when you cared for people instead of building a machine. It became a story about seeing the one person in front of you before the grand plan.",
+      "life": "You were a healer living at the edge of a forest. You knew which herb grew under which rock, and you always got up when someone knocked at night. The blue bead was the button on your medicine pouch.",
+      "ending": "Today the blue bead hangs on a flowerpot by the kitchen window. The habit this life left behind: asking how someone is, and then waiting for the whole answer.",
+      "second": "That story opens in a small house in a rainy forest. The bead closes a medicine pouch, and you get up for a knock in the night."
     },
     "oracle": {
       "name": "Temple Oracle",
-      "era": "Ancient Greece (5th c. BC) · Delphi, Greece"
+      "era": "Ancient Greece (5th c. BC) · Delphi, Greece",
+      "core": "At the heart of this life is 1920, when you wrote alone instead of going on stage. It became a story about not rushing the answer and staying with the question.",
+      "life": "At the temple in Delphi you received people who had come a long way. Before passing on an answer, you asked once more what they really wanted to know. The blue bead was a gift some traveler left behind.",
+      "ending": "Today the blue bead is tied to a bundle of letters in a drawer. The habit this life left behind: taking one breath before you answer.",
+      "second": "That story opens on the mountain path up to Delphi. The bead arrives as a stranger's gift, and you ask the question one more time."
     },
     "pirate": {
       "name": "Pirate Captain",
-      "era": "Golden Age of Piracy (17th c.) · Caribbean Sea"
+      "era": "Golden Age of Piracy (17th c.) · Caribbean Sea",
+      "core": "At the heart of this life is 1920, when you chose the stage over writing alone. It became a story about not being shy of attention and getting things started.",
+      "life": "You were captain of a pirate ship in the Caribbean. The crew voted on where to sail, and you bragged less about treasure than about narrow escapes. The blue bead was your earring.",
+      "ending": "Today the blue bead jingles on a key ring. The habit this life left behind: saying \"fine, I'll go first\" when everyone hesitates.",
+      "second": "That story opens with a vote on deck in the Caribbean. The bead swings at your ear, and you wait for the wind to turn."
     }
   },
   "help": {
     "title": "Making more of the story",
     "p1": "The six scenes move from ancient Egypt to later eras, and each asks you to choose between two roles. Pick what you would find interesting to do, not what sounds noble. Different choices on a second run lead to a different ending.",
     "p2": "Treat the role you receive as a writing prompt. Give the character a name, one worry and one friend, and write five lines about an ordinary day. It also works well as a party game: let others guess your choices first."
+  },
+  "story": {
+    "heading": "The story your six choices made",
+    "opening": "In this story you are born again and again, always with the same blue bead. You picked six of the lives yourself. The seventh, tucked in between, was picked by your points.",
+    "seventh": "The seventh life, picked by your points",
+    "turnHeading": "The choice least like this life",
+    "endHeading": "How the story ends",
+    "secondHeading": "The life that came second",
+    "scoreHeading": "See how the points added up",
+    "total": "Total",
+    "clear": "There is a comfortable gap between this life and the second one. Your six choices pointed clearly in one direction.",
+    "close": "The gap to the second life is small. One different scene might have turned this into another story.",
+    "tie": "More than one life reached the top score. The tie went to the one that earned more in the last scene where they differed."
   }
 }

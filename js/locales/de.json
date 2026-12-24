@@ -12,10 +12,10 @@
   "intro": {
     "eyebrow": "FIKTIVE GESCHICHTE · 6 SZENEN",
     "title": "Reise durch eine frühere Lebensgeschichte",
-    "subtitle": "Wähle Wege in sechs fiktiven historischen Szenen und erhalte eine Erzählrolle.",
+    "subtitle": "Wähle Wege in sechs fiktiven historischen Szenen und lies die kurze Geschichte eines früheren Lebens, die daraus entsteht.",
     "boundaryTitle": "Unterhaltungsgrenze",
     "boundary": "Diese Aktivität kann kein echtes früheres Leben erkennen oder Erinnerungen wiederherstellen. Sie ist ein fiktiver Reflexionsanstoß.",
-    "formula": "Offene Regel: Jede Wahl gibt drei Rollen 3, 2 und 1 Punkte. Die höchste Summe gewinnt; eine feste Reihenfolge löst Gleichstände.",
+    "formula": "Offene Regel: Jede Wahl gibt drei Rollen 3, 2 und 1 Punkte. Die höchste Summe gewinnt. Bei Gleichstand gewinnt die Rolle, die in der letzten Szene mit unterschiedlicher Punktzahl mehr bekommen hat.",
     "start": "Die sechs Szenen beginnen"
   },
   "journey": {
@@ -26,12 +26,14 @@
   "result": {
     "eyebrow": "GESCHICHTE BEENDET",
     "title": "Deine fiktive Erzählrolle",
-    "summary": "{name} ist die Rolle aus den sechs Entscheidungen dieses Durchlaufs.",
     "boundaryTitle": "Ergebnis einordnen",
     "boundary": "Die Rolle beschreibt nur deine Entscheidungen in dieser Aktivität. Sie ist kein Beleg für Identität, Erinnerung oder Geschichte.",
     "retry": "Erneut reisen",
     "share": "Aktivität teilen",
-    "copied": "Link kopiert"
+    "copied": "Link kopiert",
+    "save": "Karte speichern",
+    "saved": "Karte gespeichert",
+    "saveFailed": "Karte konnte nicht gespeichert werden"
   },
   "related": {
     "title": "Mit einer anderen Unterhaltung fortfahren",
@@ -45,13 +47,17 @@
   },
   "eras": {
     "egypt": {
-      "year": "3000 v. Chr.",
+      "year": "2000 v. Chr.",
       "title": "Altes Ägypten",
       "scene": "Mondlicht ergießt sich zwischen den Steinsäulen eines großen Tempels. Die Krönungszeremonie des Pharaos steht bevor. Tausende Augen sind auf dich gerichtet.",
       "choiceAIcon": "🔥",
       "choiceA": "Das Ritual leiten",
       "choiceBIcon": "📜",
-      "choiceB": "Wissen aufzeichnen"
+      "choiceB": "Wissen aufzeichnen",
+      "storyA": "Du hast vor dem Tempel die Fackel gehoben und die Krönung geleitet. Als die blaue Perle an deinem Handgelenk im Feuer aufblitzte, setzte sich der lange Zug in Bewegung.",
+      "turnA": "Die Nacht in Ägypten, in der du vor allen gestanden hast, statt mitzuschreiben. Hättest du zum Papyrus gegriffen, hätte die Geschichte viel leiser begonnen. An der Perle klebt noch Ruß von der Fackel.",
+      "storyB": "Du hast im Schatten einer Säule gesessen und den Ablauf der Zeremonie auf Papyrus festgehalten. Die fertige Rolle hast du mit einer Schnur verschlossen, an der eine blaue Perle hing.",
+      "turnB": "Die Nacht in Ägypten, in der du im Schatten geschrieben hast, statt die Zeremonie zu leiten. Hättest du die Fackel genommen, hätte dich schon in der ersten Szene eine ganze Menge angesehen. An der Perle ist noch ein Tintenfleck."
     },
     "medieval": {
       "year": "1200 n. Chr.",
@@ -60,16 +66,24 @@
       "choiceAIcon": "⚔️",
       "choiceA": "Das Schwert ergreifen",
       "choiceBIcon": "🌿",
-      "choiceB": "Den Garten pflegen"
+      "choiceB": "Den Garten pflegen",
+      "storyA": "Als die Trompeten erklangen, hast du das Schwert genommen und bist durch das Burgtor gegangen. Eine alte blaue Perle vom Markt hing am Griff und klackerte bei jedem Schritt.",
+      "turnA": "Der neblige Morgen, an dem du das Schwert genommen hast und nicht den Garten. Im Hof hättest du stattdessen Erde an den Händen gehabt. Die Perle hat noch eine Macke vom Schwertgriff.",
+      "storyB": "Die Trompeten erklangen, doch du bist bei den Rosen und Kräutern im Hof geblieben. In der Erde lag eine blaue Perle, und du hast sie an einen Rosenzweig gehängt.",
+      "turnB": "Der neblige Morgen, an dem du den Garten gewählt hast und nicht das Schwert. Vor dem Tor hättest du verpasst, wie die Rosen aufgehen. Die Perle hat noch einen feinen Kratzer von einem Dorn."
     },
     "renaissance": {
       "year": "1500 n. Chr.",
       "title": "Renaissance",
-      "scene": "Eine florentinische Werkstatt ist erfüllt vom Duft der Farben. Durch das Fenster bereiten Expeditionsschiffe die Abfahrt zu neuen Kontinenten vor.",
+      "scene": "Eine florentinische Werkstatt ist erfüllt vom Duft der Farben. Draußen auf der Straße suchen Kaufleute Geldgeber für Schiffe, die neue Seewege finden sollen.",
       "choiceAIcon": "🎨",
       "choiceA": "Kunst erschaffen",
       "choiceBIcon": "💰",
-      "choiceB": "Die Expedition finanzieren"
+      "choiceB": "Die Expedition finanzieren",
+      "storyA": "Du hast in einer Werkstatt in Florenz bis spät in die Nacht Farben gerieben. Neben dir lag eine blaue Perle vom Antiquitätenhändler, und genau in diesem Ton hast du den Himmel gemalt.",
+      "turnA": "Der Nachmittag in Florenz, an dem du zum Pinsel gegriffen hast, statt eine Reise zu bezahlen. Mit deiner Unterschrift hättest du die Tage bis zur Rückkehr des Schiffes gezählt. Im Loch der Perle steckt noch Farbe.",
+      "storyB": "An einem Tisch in Florenz hast du unterschrieben und eine weite Seereise bezahlt. Dem Kapitän hast du als Glücksbringer eine blaue Perle mitgegeben. Jahre später kam sie voller Salz zurück.",
+      "turnB": "Der Nachmittag in Florenz, an dem du Geld in eine Reise gesteckt hast, statt zum Pinsel zu greifen. Mit dem Bild wäre das Meer auf der Leinwand geblieben. Die Perle hat noch einen weißen Rand aus Salz."
     },
     "exploration": {
       "year": "1700 n. Chr.",
@@ -78,7 +92,11 @@
       "choiceAIcon": "⚓",
       "choiceA": "In See stechen",
       "choiceBIcon": "⭐",
-      "choiceB": "Die Sterne kartieren"
+      "choiceB": "Die Sterne kartieren",
+      "storyA": "Du bist an Bord gegangen und hast am Bug gestanden, bis der Hafen nicht mehr zu sehen war. Die blaue Perle rollte mit den Wellen im Kompasskasten hin und her.",
+      "turnA": "Der Morgen am Hafen, an dem du an Bord gegangen bist, statt die Sterne zu beobachten. In der Sternwarte hättest du den Himmel gelesen, statt das Meer zu überqueren. An der Perle ist noch Rost vom Kompasskasten.",
+      "storyB": "Du hast dem Schiff nachgewinkt und bist in der Sternwarte geblieben, um Nacht für Nacht die Sterne zu notieren. Auf deiner Sternkarte lag eine blaue Perle auf dem Stern, der noch keinen Namen hatte.",
+      "turnB": "Die Nacht, in der du in der Sternwarte geblieben bist, statt an Bord zu gehen. Auf See hättest du den namenlosen Stern jemand anderem überlassen. An der Perle klebt noch ein Tropfen Wachs."
     },
     "industrial": {
       "year": "1850 n. Chr.",
@@ -87,7 +105,11 @@
       "choiceAIcon": "⚙️",
       "choiceA": "Die Maschine bauen",
       "choiceBIcon": "💚",
-      "choiceB": "Menschen heilen"
+      "choiceB": "Menschen heilen",
+      "storyA": "In einer Fabrik voller Dampf hast du eine neue Maschine zusammengebaut. Als die letzte Schraube saß, hast du eine blaue Perle neben das Manometer gehängt und die Maschine zum ersten Mal gestartet.",
+      "turnA": "Der Tag in der Fabrik, an dem du eine Maschine gebaut hast, statt Kranke zu versorgen. Mit der Arzttasche hättest du auf Husten gelauscht und nicht auf Dampf. Die Perle ist noch ein wenig ölig.",
+      "storyB": "Statt in die Fabrik bist du von Haus zu Haus zu den Kranken gegangen. Ein ängstliches Kind durfte die blaue Perle halten und sollte sie zurückgeben, sobald es gesund war.",
+      "turnB": "Der Tag im Dorf, an dem du Menschen versorgt hast, statt eine Maschine zu bauen. In der Fabrik wärst du nie dem Kind begegnet, das mit der Perle in der Hand eingeschlafen ist. Sie riecht noch nach Kräutern."
     },
     "modern": {
       "year": "1920 n. Chr.",
@@ -96,46 +118,95 @@
       "choiceAIcon": "🎭",
       "choiceA": "Auf der Bühne glänzen",
       "choiceBIcon": "✍️",
-      "choiceB": "In Einsamkeit schreiben"
+      "choiceB": "In Einsamkeit schreiben",
+      "storyA": "Du hast auf einer Theaterbühne gestanden, während die Band Jazz spielte. Dass in deinem Kostüm eine blaue Perle eingenäht war, wusste niemand außer dir.",
+      "turnA": "Die Nacht, in der du im Scheinwerferlicht gestanden hast, statt allein zu schreiben. Im Café hättest du die Feder gehört und nicht den Applaus. An der Perle hängt noch ein Faden vom Kostüm.",
+      "storyB": "Du hast jeden Abend in der Ecke eines stillen Cafés geschrieben. Wenn ein Satz stockte, hast du eine blaue Perle unter den Fingern gerollt, bis sie zur ersten Zeile deines ersten Buches wurde.",
+      "turnB": "Die Nacht, in der du allein geschrieben hast, statt auf die Bühne zu gehen. Im Theater wären aus den Sätzen vielleicht Dialoge geworden. Die Perle hat noch einen Kaffeefleck."
     }
   },
   "types": {
     "knight": {
       "name": "Ritterkommandant",
-      "era": "Mittelalterliches Europa (12. Jh.) · Normandie, Frankreich"
+      "era": "Mittelalterliches Europa (12. Jh.) · Normandie, Frankreich",
+      "core": "Im Mittelpunkt dieses Lebens steht das Schwert, das du 1200 dem Garten vorgezogen hast. Daraus wurde eine Geschichte darüber, den gefährlichen Platz nicht anderen zu überlassen.",
+      "life": "Du hast in der Normandie eine Schar Ritter angeführt. Beim Ausritt warst du ganz vorn, bei der Heimkehr ganz hinten. Die blaue Perle, das Geschenk eines Pilgers, war innen an der Rüstung befestigt.",
+      "ending": "Heute hängt die blaue Perle an einer Haustürklinke. Die Gewohnheit, die dieses Leben hinterlassen hat: sich nach dem Überqueren der Straße umdrehen und schauen, ob alle drüben sind.",
+      "second": "Diese Geschichte beginnt an einem Burgtor in der Normandie. Die Perle steckt in der Rüstung, und du reitest voran."
     },
     "scholar": {
       "name": "Königlicher Gelehrter",
-      "era": "Altes Ägypten (15. Jh. v. Chr.) · Theben"
+      "era": "Altes Ägypten (15. Jh. v. Chr.) · Theben",
+      "core": "Aufschreiben, den Garten pflegen, Sterne beobachten, allein schreiben: Mindestens drei davon hast du gewählt. Daraus wurde eine Geschichte darüber, erst genau hinzusehen und mitzuschreiben.",
+      "life": "Du hast im Palast von Theben geforscht. Jedes Jahr hast du den Wasserstand des Nils notiert, und eine falsche Zahl hast du selbst vor dem König berichtigt. Die blaue Perle hing an deinem Pinselkasten.",
+      "ending": "Heute hängt die blaue Perle am Lesebändchen eines dicken Buches. Die Gewohnheit, die dieses Leben hinterlassen hat: eine Zahl noch einmal prüfen, die man auch hätte durchgehen lassen können.",
+      "second": "Diese Geschichte beginnt im Morgengrauen beim Messen des Nils. Die Perle hängt am Pinselkasten, und du berichtigst eine einzige Zahl."
     },
     "painter": {
       "name": "Renaissance-Maler",
-      "era": "Renaissance (15. Jh.) · Florenz, Italien"
+      "era": "Renaissance (15. Jh.) · Florenz, Italien",
+      "core": "In Florenz hast du die Malerei gewählt und 1920 die Bühne. Daraus wurde eine Geschichte darüber, das Innere nach außen zu holen und anderen zu zeigen.",
+      "life": "Du hast in Florenz gemalt. Für die Gesichter am Rand eines Freskos hast du dir mehr Zeit genommen als für die Hauptfigur. Die blaue Perle landete im Bild, als Halskette eines Kindes.",
+      "ending": "Heute hängt die blaue Perle an der Ecke eines kleinen Bilderrahmens. Die Gewohnheit, die dieses Leben hinterlassen hat: der Farbe des Abendhimmels einen Namen geben.",
+      "second": "Diese Geschichte beginnt vor einem Fresko, das noch feucht ist. Die Perle wandert ins Bild, und du malst noch ein Gesicht in die Ecke."
     },
     "royal": {
       "name": "Weiser Monarch",
-      "era": "Byzantinisches Reich (6. Jh.) · Konstantinopel"
+      "era": "Byzantinisches Reich (6. Jh.) · Konstantinopel",
+      "core": "Im Mittelpunkt dieses Lebens steht die Maschine, die du 1850 bauen wolltest. Daraus wurde eine Geschichte darüber, Großes in die Hand zu nehmen, das nur viele gemeinsam bewegen.",
+      "life": "Du hast in Konstantinopel regiert, allerdings nur in dieser Geschichte. Vor jedem Urteil hast du die Gegenstimme bis zum Ende angehört und dabei die blaue Perle in der Hand gerollt.",
+      "ending": "Heute liegt die blaue Perle mitten auf einem Tisch mit vielen Stühlen. Die Gewohnheit, die dieses Leben hinterlassen hat: vor einer Entscheidung zuerst die stillste Person fragen.",
+      "second": "Diese Geschichte beginnt in einem großen Ratssaal in Konstantinopel. Die Perle rollt in deiner Hand, und du hörst zu, bis alle gesprochen haben."
     },
     "explorer": {
       "name": "Großer Entdecker",
-      "era": "Zeitalter der Entdeckungen (16. Jh.) · Lissabon, Portugal"
+      "era": "Zeitalter der Entdeckungen (16. Jh.) · Lissabon, Portugal",
+      "core": "1500 hast du eine weite Seereise bezahlt, 1700 bist du selbst an Bord gegangen. Daraus wurde eine Geschichte darüber, Orte, die neugierig machen, am Ende selbst zu besuchen.",
+      "life": "Du bist von Lissabon aus auf Entdeckungsfahrt gegangen. Nach jeder Rückkehr hast du eine falsche Küstenlinie auf der Karte gelöscht und neu gezeichnet. Die blaue Perle hing an der Schnur der Kartenrolle.",
+      "ending": "Heute hängt die blaue Perle am Reißverschluss einer Reisetasche. Die Gewohnheit, die dieses Leben hinterlassen hat: ab und zu eine Seitenstraße nehmen, auch wenn man den Weg kennt.",
+      "second": "Diese Geschichte beginnt vor Sonnenaufgang an einem Kai in Lissabon. Die Perle hängt an der Kartenrolle, und dein Finger liegt auf der leeren Stelle der Karte."
     },
     "healer": {
       "name": "Waldheiler",
-      "era": "Keltische Ära (5. Jh.) · Irland/Schottland"
+      "era": "Keltische Ära (5. Jh.) · Irland/Schottland",
+      "core": "Im Mittelpunkt dieses Lebens steht das Jahr 1850, in dem du Menschen versorgt hast, statt eine Maschine zu bauen. Daraus wurde eine Geschichte darüber, zuerst den Menschen vor sich zu sehen.",
+      "life": "Du hast am Waldrand gelebt und Kranke behandelt. Du wusstest, welches Kraut unter welchem Felsen wächst, und bist immer aufgestanden, wenn es nachts klopfte. Die blaue Perle war der Knopf an deinem Arzneibeutel.",
+      "ending": "Heute hängt die blaue Perle an einem Blumentopf am Küchenfenster. Die Gewohnheit, die dieses Leben hinterlassen hat: fragen, wie es jemandem geht, und die ganze Antwort abwarten.",
+      "second": "Diese Geschichte beginnt in einem kleinen Haus im verregneten Wald. Die Perle schließt den Arzneibeutel, und du stehst auf, weil es nachts klopft."
     },
     "oracle": {
       "name": "Tempelorakel",
-      "era": "Antikes Griechenland (5. Jh. v. Chr.) · Delphi"
+      "era": "Antikes Griechenland (5. Jh. v. Chr.) · Delphi",
+      "core": "Im Mittelpunkt dieses Lebens steht das Jahr 1920, in dem du allein geschrieben hast, statt auf die Bühne zu gehen. Daraus wurde eine Geschichte darüber, sich mit der Antwort Zeit zu lassen.",
+      "life": "Im Tempel von Delphi hast du Menschen empfangen, die von weit her kamen. Bevor du eine Antwort weitergegeben hast, hast du noch einmal gefragt, was sie wirklich wissen wollten. Die blaue Perle hatte ein Reisender dagelassen.",
+      "ending": "Heute hängt die blaue Perle an einem Bündel Briefe in einer Schublade. Die Gewohnheit, die dieses Leben hinterlassen hat: einmal durchatmen, bevor man antwortet.",
+      "second": "Diese Geschichte beginnt auf dem Bergpfad nach Delphi. Die Perle kommt als Geschenk eines fremden Gastes, und du stellst die Frage noch einmal."
     },
     "pirate": {
       "name": "Piratenkapitän",
-      "era": "Goldenes Zeitalter der Piraterie (17. Jh.) · Karibik"
+      "era": "Goldenes Zeitalter der Piraterie (17. Jh.) · Karibik",
+      "core": "Im Mittelpunkt dieses Lebens steht das Jahr 1920, in dem du die Bühne dem einsamen Schreiben vorgezogen hast. Daraus wurde eine Geschichte darüber, Blicke nicht zu scheuen und den Anfang zu machen.",
+      "life": "Du hast in der Karibik ein Piratenschiff geführt. Über den Kurs hat die Mannschaft abgestimmt, und geprahlt hast du weniger mit Beute als mit knappen Fluchten. Die blaue Perle war dein Ohrring.",
+      "ending": "Heute klimpert die blaue Perle an einem Schlüsselbund. Die Gewohnheit, die dieses Leben hinterlassen hat: „Na gut, ich fang an“ sagen, wenn alle zögern.",
+      "second": "Diese Geschichte beginnt mit einer Abstimmung an Deck in der Karibik. Die Perle schaukelt an deinem Ohr, und du wartest, bis der Wind dreht."
     }
   },
   "help": {
     "title": "So hast du mehr von der Geschichte",
     "p1": "Die sechs Szenen führen vom alten Ägypten in spätere Zeiten, und jedes Mal wählst du eine von zwei Rollen. Nimm, was du gern tun würdest, nicht was edel klingt. Andere Entscheidungen können zu einem anderen Ende führen.",
     "p2": "Nutze die Rolle als Schreibanlass: Gib der Figur einen Namen, eine Sorge und einen Freund und beschreibe in fünf Zeilen einen gewöhnlichen Tag. In der Runde können die anderen erst deine Wahl raten."
+  },
+  "story": {
+    "heading": "Die Geschichte aus deinen sechs Entscheidungen",
+    "opening": "In dieser Geschichte kommst du immer wieder zur Welt, jedes Mal mit derselben blauen Perle. Sechs Leben hast du selbst gewählt. Das siebte, das dazwischen liegt, haben die Punkte gewählt.",
+    "seventh": "Das siebte Leben, gewählt von den Punkten",
+    "turnHeading": "Die Wahl, die am wenigsten zu diesem Leben passt",
+    "endHeading": "Wie die Geschichte endet",
+    "secondHeading": "Das Leben auf Platz zwei",
+    "scoreHeading": "So kamen die Punkte zusammen",
+    "total": "Summe",
+    "clear": "Der Abstand zum zweiten Leben ist deutlich. Deine sechs Entscheidungen zeigten klar in eine Richtung.",
+    "close": "Der Abstand zum zweiten Leben ist klein. Eine einzige andere Szene hätte vielleicht eine andere Geschichte ergeben.",
+    "tie": "Mehr als ein Leben kam auf die höchste Punktzahl. Entschieden hat die letzte Szene, in der sie verschieden viele Punkte bekamen: Das Leben mit den meisten Punkten dort hat gewonnen."
   }
 }

@@ -12,10 +12,10 @@
   "intro": {
     "eyebrow": "HISTORIA FICTICIA · 6 ESCENAS",
     "title": "Viaje de historia de vidas pasadas",
-    "subtitle": "Elige un camino en seis escenas históricas ficticias y recibe un papel narrativo.",
+    "subtitle": "Elige un camino en seis escenas históricas ficticias y lee el breve relato de vida pasada que forman tus elecciones.",
     "boundaryTitle": "Límite de entretenimiento",
     "boundary": "Esta actividad no identifica una vida pasada real ni recupera recuerdos. Es una propuesta de reflexión ficticia.",
-    "formula": "Regla publicada: cada elección suma 3, 2 y 1 puntos a tres papeles. Gana el total más alto; un orden fijo resuelve empates.",
+    "formula": "Regla publicada: cada elección suma 3, 2 y 1 puntos a tres papeles. Gana el total más alto. Si hay empate, gana el papel que sumó más en la última escena en la que los empatados recibieron puntos distintos.",
     "start": "Entrar en las seis escenas"
   },
   "journey": {
@@ -26,12 +26,14 @@
   "result": {
     "eyebrow": "HISTORIA COMPLETA",
     "title": "Tu papel narrativo ficticio",
-    "summary": "{name} es el papel producido por las seis elecciones de esta sesión.",
     "boundaryTitle": "Pon el resultado en contexto",
     "boundary": "El papel solo describe tus elecciones en esta actividad. No es evidencia sobre identidad, memoria o historia.",
     "retry": "Viajar de nuevo",
     "share": "Compartir la actividad",
-    "copied": "Enlace copiado"
+    "copied": "Enlace copiado",
+    "save": "Guardar la tarjeta",
+    "saved": "Tarjeta guardada",
+    "saveFailed": "No se pudo guardar la tarjeta"
   },
   "related": {
     "title": "Continúa con otra actividad de entretenimiento",
@@ -45,31 +47,43 @@
   },
   "eras": {
     "egypt": {
-      "year": "3000 a.C.",
+      "year": "2000 a.C.",
       "title": "Antiguo Egipto",
       "scene": "La luz de la luna se filtra entre las columnas de piedra de un gran templo. La ceremonia de coronación del Faraón está a punto de comenzar. Miles de miradas se fijan en ti.",
       "choiceAIcon": "🔥",
       "choiceA": "Dirigir el ritual",
       "choiceBIcon": "📜",
-      "choiceB": "Registrar el conocimiento"
+      "choiceB": "Registrar el conocimiento",
+      "storyA": "Levantaste la antorcha ante el templo y dirigiste la coronación. Cuando la cuenta azul de tu muñeca brilló con el fuego, la larga procesión se puso en marcha.",
+      "turnA": "La noche de Egipto en que te pusiste delante de todos en vez de anotarlo. Si hubieras tomado el papiro, la historia habría empezado con mucho más silencio. La cuenta aún guarda hollín de la antorcha.",
+      "storyB": "Te sentaste a la sombra de una columna y anotaste en papiro el orden de la ceremonia. Ataste el rollo terminado con un cordón que llevaba una cuenta azul.",
+      "turnB": "La noche de Egipto en que escribiste a la sombra en vez de dirigir la ceremonia. Si hubieras tomado la antorcha, una multitud te habría mirado desde la primera escena. La cuenta aún tiene una mancha de tinta."
     },
     "medieval": {
       "year": "1200 d.C.",
       "title": "Europa Medieval",
       "scene": "La niebla se aferra a los muros del castillo. A lo lejos suenan trompetas de guerra, mientras las rosas florecen en el patio. Llega el momento de elegir.",
       "choiceAIcon": "⚔️",
-      "choiceA": "Empunar la espada",
+      "choiceA": "Empuñar la espada",
       "choiceBIcon": "🌿",
-      "choiceB": "Cuidar el jardín"
+      "choiceB": "Cuidar el jardín",
+      "storyA": "Al sonar las trompetas, tomaste la espada y saliste por la puerta del castillo. Una vieja cuenta azul comprada en el mercado colgaba de la empuñadura y tintineaba a cada paso.",
+      "turnA": "La mañana de niebla en que elegiste la espada y no el jardín. Si te hubieras quedado en el patio, tendrías tierra en las manos. La cuenta aún tiene una muesca de golpear la empuñadura.",
+      "storyB": "Sonaron las trompetas, pero te quedaste en el patio con las rosas y las hierbas. Entre la tierra apareció una cuenta azul y la colgaste de una rama del rosal.",
+      "turnB": "La mañana de niebla en que elegiste el jardín y no la espada. Si hubieras salido por la puerta, te habrías perdido las rosas abriéndose. La cuenta aún tiene el arañazo fino de una espina."
     },
     "renaissance": {
       "year": "1500 d.C.",
       "title": "Renacimiento",
-      "scene": "Un taller florentino se llena con el aroma de la pintura. Por la ventana, los barcos de expedición se preparan para zarpar hacia nuevos continentes.",
+      "scene": "Un taller florentino se llena con el aroma de la pintura. En la calle, los mercaderes buscan a quien ponga dinero para los barcos que irán en busca de nuevas rutas.",
       "choiceAIcon": "🎨",
       "choiceA": "Crear arte",
       "choiceBIcon": "💰",
-      "choiceB": "Financiar la expedición"
+      "choiceB": "Financiar la expedición",
+      "storyA": "Moliste pigmentos hasta muy tarde en un taller de Florencia. Tenías al lado una cuenta azul de un anticuario, y pintaste el cielo del cuadro justo de ese color.",
+      "turnA": "La tarde de Florencia en que tomaste el pincel en vez de pagar un viaje. Si hubieras firmado, habrías contado los días hasta el regreso del barco. En el agujero de la cuenta aún queda pintura.",
+      "storyB": "En una mesa de Florencia firmaste para pagar un viaje lejano. Le diste al capitán una cuenta azul para la suerte, y años después volvió cubierta de sal.",
+      "turnB": "La tarde de Florencia en que pusiste dinero en un viaje en vez de tomar el pincel. Si hubieras elegido el cuadro, el mar se habría quedado en el lienzo. La cuenta aún tiene un rastro blanco de sal."
     },
     "exploration": {
       "year": "1700 d.C.",
@@ -78,16 +92,24 @@
       "choiceAIcon": "⚓",
       "choiceA": "Zarpar al mar",
       "choiceBIcon": "⭐",
-      "choiceB": "Cartografiar las estrellas"
+      "choiceB": "Cartografiar las estrellas",
+      "storyA": "Subiste al barco y te quedaste en la proa hasta perder de vista el puerto. La cuenta azul rodaba con las olas dentro de la caja de la brújula.",
+      "turnA": "La mañana del puerto en que subiste al barco en vez de mirar las estrellas. Si te hubieras quedado, habrías leído el cielo en lugar de cruzar el mar. La cuenta aún lleva óxido de la caja de la brújula.",
+      "storyB": "Despediste al barco y te quedaste en el observatorio, anotando estrellas noche tras noche. En tu mapa del cielo, una cuenta azul marcaba la que aún no tenía nombre.",
+      "turnB": "La noche en que te quedaste en el observatorio en vez de subir al barco. Si hubieras zarpado, otra persona habría anotado aquella estrella sin nombre. La cuenta aún tiene una gota de cera."
     },
     "industrial": {
       "year": "1850 d.C.",
       "title": "Revolución Industrial",
       "scene": "Los motores de vapor rugen y el humo se eleva de las chimeneas. Mientras tanto, en el campo, la gente aún cree en el poder curativo de la naturaleza.",
       "choiceAIcon": "⚙️",
-      "choiceA": "Construir la maquina",
+      "choiceA": "Construir la máquina",
       "choiceBIcon": "💚",
-      "choiceB": "Sanar a la gente"
+      "choiceB": "Sanar a la gente",
+      "storyA": "En una fábrica llena de vapor montaste una máquina nueva. El día que apretaste el último tornillo, colgaste una cuenta azul junto al manómetro y la pusiste en marcha.",
+      "turnA": "El día de la fábrica en que construiste una máquina en vez de cuidar a los enfermos. Con un maletín en la mano, habrías escuchado toses y no vapor. La cuenta aún está un poco grasienta.",
+      "storyB": "No fuiste a la fábrica: ibas de casa en casa visitando a los enfermos. A una niña asustada le dejaste la cuenta azul y le pediste que te la devolviera al curarse.",
+      "turnB": "El día del pueblo en que cuidaste a la gente en vez de construir una máquina. En la fábrica nunca habrías conocido a la niña que se durmió con la cuenta en la mano. Todavía huele a hierbas."
     },
     "modern": {
       "year": "1920 d.C.",
@@ -96,46 +118,95 @@
       "choiceAIcon": "🎭",
       "choiceA": "Brillar en el escenario",
       "choiceBIcon": "✍️",
-      "choiceB": "Escribir en soledad"
+      "choiceB": "Escribir en soledad",
+      "storyA": "Saliste al escenario de un teatro mientras sonaba el jazz. Nadie más sabía que llevabas una cuenta azul cosida por dentro del traje.",
+      "turnA": "La noche en que estuviste bajo los focos en vez de escribir a solas. En el café habrías oído la pluma y no los aplausos. En la cuenta aún hay un hilo del traje.",
+      "storyB": "Escribías cada noche en el rincón de un café tranquilo. Cuando una frase se atascaba, hacías rodar una cuenta azul entre los dedos, hasta que la cuenta fue la primera línea de tu primer libro.",
+      "turnB": "La noche en que escribiste a solas en vez de salir al escenario. En el teatro, aquellas frases quizá habrían sido diálogos. La cuenta aún tiene una mancha de café."
     }
   },
   "types": {
     "knight": {
       "name": "Comandante Caballero",
-      "era": "Europa Medieval (s. XII) · Normandía, Francia"
+      "era": "Europa Medieval (s. XII) · Normandía, Francia",
+      "core": "En el centro de esta vida está la espada que elegiste en 1200 en lugar del jardín. Salió una historia sobre no dejarle a otro el puesto peligroso.",
+      "life": "Estabas al mando de un grupo de caballeros en Normandía. Al salir ibas delante; al volver, detrás de todos. La cuenta azul, regalo de un peregrino, iba sujeta por dentro de la armadura.",
+      "ending": "Hoy la cuenta azul cuelga del picaporte de una casa. El hábito que dejó esta vida: volverse después de cruzar la calle para ver si han cruzado todos.",
+      "second": "Esa historia empieza ante la puerta de un castillo de Normandía. La cuenta va escondida en la armadura y tú cabalgas delante."
     },
     "scholar": {
       "name": "Erudito Real",
-      "era": "Antiguo Egipto (s. XV a.C.) · Tebas"
+      "era": "Antiguo Egipto (s. XV a.C.) · Tebas",
+      "core": "Anotar, cuidar el jardín, observar estrellas, escribir a solas: elegiste al menos tres de estas cuatro cosas. Salió una historia sobre mirar bien y tomar nota antes de lanzarse.",
+      "life": "Estudiabas y escribías en el palacio de Tebas. Cada año anotabas la altura del Nilo y, si encontrabas un número mal, lo corregías incluso delante del rey. La cuenta azul colgaba del estuche de los pinceles.",
+      "ending": "Hoy la cuenta azul cuelga de la cinta de un libro grueso. El hábito que dejó esta vida: comprobar otra vez un número que se podía dejar pasar.",
+      "second": "Esa historia empieza al amanecer, midiendo la altura del Nilo. La cuenta cuelga del estuche y tú corriges un solo número."
     },
     "painter": {
       "name": "Pintor Renacentista",
-      "era": "Renacimiento (s. XV) · Florencia, Italia"
+      "era": "Renacimiento (s. XV) · Florencia, Italia",
+      "core": "Elegiste la pintura en Florencia y el escenario en 1920. Salió una historia sobre sacar lo que se lleva dentro y dejar que otros lo vean.",
+      "life": "Pintabas en Florencia. Dedicabas más tiempo a las caras del rincón de un fresco que a su protagonista. La cuenta azul acabó dentro del cuadro, en el collar de una niña.",
+      "ending": "Hoy la cuenta azul cuelga de la esquina de un marco pequeño. El hábito que dejó esta vida: ponerle nombre al color del cielo al atardecer.",
+      "second": "Esa historia empieza ante un fresco todavía húmedo. La cuenta se cuela en la pintura y tú añades una cara más en el rincón."
     },
     "royal": {
       "name": "Monarca Sabio",
-      "era": "Imperio Bizantino (s. VI) · Constantinopla"
+      "era": "Imperio Bizantino (s. VI) · Constantinopla",
+      "core": "En el centro de esta vida está la máquina que decidiste construir en 1850. Salió una historia sobre hacerse cargo de algo grande que solo se mueve entre muchos.",
+      "life": "Gobernabas en Constantinopla, en un reinado que solo existe en este relato. Antes de juzgar escuchabas hasta el final a quien no estaba de acuerdo, mientras hacías girar la cuenta azul en la palma.",
+      "ending": "Hoy la cuenta azul está en el centro de una mesa con muchas sillas. El hábito que dejó esta vida: preguntar primero a la persona más callada antes de decidir.",
+      "second": "Esa historia empieza en una gran sala de consejo de Constantinopla. La cuenta gira en tu mano y tú escuchas hasta la última persona."
     },
     "explorer": {
       "name": "Gran Explorador",
-      "era": "Era de Exploración (s. XVI) · Lisboa, Portugal"
+      "era": "Era de Exploración (s. XVI) · Lisboa, Portugal",
+      "core": "En 1500 pagaste un viaje lejano y en 1700 subiste tú al barco. Salió una historia sobre acabar yendo a ver los lugares que despiertan curiosidad.",
+      "life": "Salías a explorar desde Lisboa. Cada vez que volvías, borrabas del mapa una costa equivocada y la dibujabas de nuevo. La cuenta azul colgaba del cordón del tubo de los mapas.",
+      "ending": "Hoy la cuenta azul cuelga de la cremallera de una bolsa de viaje. El hábito que dejó esta vida: desviarse de vez en cuando por otra calle, aunque se conozca el camino.",
+      "second": "Esa historia empieza en un muelle de Lisboa antes del alba. La cuenta cuelga del tubo de los mapas y tú señalas la parte en blanco."
     },
     "healer": {
       "name": "Sanador del Bosque",
-      "era": "Era Celta (s. V) · Irlanda/Escocia"
+      "era": "Era Celta (s. V) · Irlanda/Escocia",
+      "core": "En el centro de esta vida está 1850, cuando cuidaste a la gente en vez de construir una máquina. Salió una historia sobre ver primero a la persona que se tiene delante.",
+      "life": "Vivías junto al bosque y curabas a la gente. Sabías qué hierba crecía bajo qué roca, y si llamaban de noche siempre te levantabas. La cuenta azul era el botón de tu bolsa de remedios.",
+      "ending": "Hoy la cuenta azul cuelga de una maceta en la ventana de la cocina. El hábito que dejó esta vida: preguntar cómo estás y esperar la respuesta entera.",
+      "second": "Esa historia empieza en una casita de un bosque lluvioso. La cuenta cierra la bolsa de remedios y tú te levantas cuando llaman de noche."
     },
     "oracle": {
-      "name": "Oraculo del Templo",
-      "era": "Antigua Grecia (s. V a.C.) · Delfos"
+      "name": "Oráculo del Templo",
+      "era": "Antigua Grecia (s. V a.C.) · Delfos",
+      "core": "En el centro de esta vida está 1920, cuando escribiste a solas en vez de salir al escenario. Salió una historia sobre no apurar la respuesta y quedarse un rato con la pregunta.",
+      "life": "En el templo de Delfos recibías a gente que venía de muy lejos. Antes de transmitir una respuesta, volvías a preguntar qué querían saber de verdad. La cuenta azul fue el regalo de un viajero.",
+      "ending": "Hoy la cuenta azul está atada a un montón de cartas en un cajón. El hábito que dejó esta vida: respirar una vez antes de contestar.",
+      "second": "Esa historia empieza en el camino de montaña que sube a Delfos. La cuenta llega como regalo de alguien desconocido y tú repites la pregunta."
     },
     "pirate": {
-      "name": "Capitan Pirata",
-      "era": "Edad de Oro de la Piratería (s. XVII) · Caribe"
+      "name": "Capitán Pirata",
+      "era": "Edad de Oro de la Piratería (s. XVII) · Caribe",
+      "core": "En el centro de esta vida está 1920, cuando elegiste el escenario y no la escritura a solas. Salió una historia sobre no temer las miradas y dar el primer paso.",
+      "life": "Capitaneabas un barco pirata en el Caribe. El rumbo se votaba con la tripulación, y presumías menos del tesoro que de las fugas por los pelos. La cuenta azul era tu pendiente.",
+      "ending": "Hoy la cuenta azul tintinea en un llavero. El hábito que dejó esta vida: decir «venga, empiezo yo» cuando todos dudan.",
+      "second": "Esa historia empieza con una votación en cubierta, en el Caribe. La cuenta se balancea junto a tu oreja y tú esperas a que cambie el viento."
     }
   },
   "help": {
     "title": "Cómo sacarle más partido a la historia",
     "p1": "Las seis escenas van del antiguo Egipto a épocas posteriores y en cada una eliges entre dos papeles. Escoge lo que te gustaría hacer, no lo que suena noble. Otras elecciones pueden llevar a otro final.",
     "p2": "Usa el papel que te toque como idea para escribir: dale un nombre, una preocupación y una amistad, y cuenta un día normal en cinco líneas. En grupo, dejad que los demás adivinen antes vuestras elecciones."
+  },
+  "story": {
+    "heading": "La historia que formaron tus seis elecciones",
+    "opening": "En esta historia naces una y otra vez, siempre con la misma cuenta azul. Seis de las vidas las elegiste tú. La séptima, que queda entre ellas, la eligieron los puntos.",
+    "seventh": "La séptima vida, elegida por los puntos",
+    "turnHeading": "La elección más distinta de esta vida",
+    "endHeading": "Cómo termina la historia",
+    "secondHeading": "La vida que quedó segunda",
+    "scoreHeading": "Ver cómo se sumaron los puntos",
+    "total": "Total",
+    "clear": "Hay una distancia cómoda entre esta vida y la segunda. Tus seis elecciones apuntaron con claridad en una dirección.",
+    "close": "La distancia con la segunda vida es pequeña. Con una sola escena distinta, quizá habría salido otra historia.",
+    "tie": "Más de una vida llegó a la puntuación más alta. Ganó la que sumó más en la última escena en la que recibieron puntos distintos."
   }
 }
