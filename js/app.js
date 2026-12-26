@@ -1,3 +1,13 @@
+// The second tap of a double tap must not answer the next question or press what appears under the finger.
+(function (options) {
+  var last = null;
+  document.addEventListener('click', function (e) {
+    if (!e.isTrusted || !e.detail) return; // keyboard and scripts
+    var quick = last && e.timeStamp - last.time < 400 && Math.abs(e.clientX - last.x) < 30 && Math.abs(e.clientY - last.y) < 30;
+    if (quick && (e.target !== last.target || e.target.closest(options))) { e.preventDefault(); e.stopImmediatePropagation(); return; }
+    last = { time: e.timeStamp, x: e.clientX, y: e.clientY, target: e.target };
+  }, true);
+})('#journey .choice, #choice-a, #choice-b');
 const PAST_LIFE_TYPES=['knight','scholar','painter','royal','explorer','healer','oracle','pirate'];
 // Each choice adds 3, 2 and 1 points. Every life wins 7 to 9 of the 64 possible answer sets.
 const PAST_LIFE_ERAS=[
