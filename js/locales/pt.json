@@ -29,7 +29,7 @@
     "boundaryTitle": "Mantenha o contexto",
     "boundary": "O papel descreve apenas suas escolhas nesta atividade. Não é evidência de identidade, memória ou história.",
     "retry": "Viajar novamente",
-    "share": "Compartilhar atividade",
+    "share": "Enviar o teste a amigos",
     "copied": "Link copiado",
     "save": "Salvar o cartão da história",
     "saved": "Cartão salvo",
@@ -43,7 +43,7 @@
     "animal": "História animal"
   },
   "share": {
-    "text": "Experimente esta atividade fictícia e privada de seis cenas."
+    "text": "Se você tivesse uma vida passada, quem seria? Seis escolhas escrevem a sua história."
   },
   "eras": {
     "egypt": {

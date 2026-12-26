@@ -29,7 +29,7 @@
     "boundaryTitle": "Garder le résultat en contexte",
     "boundary": "Le rôle décrit uniquement vos choix dans cette activité. Ce n'est pas une preuve d'identité, de mémoire ou d'histoire.",
     "retry": "Voyager encore",
-    "share": "Partager l'activité",
+    "share": "Envoyer le test à des amis",
     "copied": "Lien copié",
     "save": "Enregistrer la carte",
     "saved": "Carte enregistrée",
@@ -43,7 +43,7 @@
     "animal": "Histoire animale"
   },
   "share": {
-    "text": "Essayez cette activité fictive et privée en six scènes."
+    "text": "Si vous aviez eu une vie antérieure, qui étiez-vous ? Six choix écrivent votre histoire."
   },
   "eras": {
     "egypt": {

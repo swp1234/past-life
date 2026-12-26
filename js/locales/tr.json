@@ -29,7 +29,7 @@
     "boundaryTitle": "Sonucu bağlamında tutun",
     "boundary": "Rol yalnızca bu etkinlikteki seçimlerinizi açıklar. Kimlik, anı veya tarih kanıtı değildir.",
     "retry": "Yeniden yolculuk et",
-    "share": "Etkinliği paylaş",
+    "share": "Testi arkadaşlarına gönder",
     "copied": "Bağlantı kopyalandı",
     "save": "Hikâye kartını kaydet",
     "saved": "Kart kaydedildi",
@@ -43,7 +43,7 @@
     "animal": "Hayvan Hikâyesi"
   },
   "share": {
-    "text": "Seçimleri gizli tutan altı sahneli kurgusal hikâye etkinliğini deneyin."
+    "text": "Geçmiş bir hayatın olsaydı kim olurdun? Altı seçim hikâyeni yazar."
   },
   "eras": {
     "egypt": {

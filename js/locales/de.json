@@ -29,7 +29,7 @@
     "boundaryTitle": "Ergebnis einordnen",
     "boundary": "Die Rolle beschreibt nur deine Entscheidungen in dieser Aktivität. Sie ist kein Beleg für Identität, Erinnerung oder Geschichte.",
     "retry": "Erneut reisen",
-    "share": "Aktivität teilen",
+    "share": "Test an Freunde schicken",
     "copied": "Link kopiert",
     "save": "Karte speichern",
     "saved": "Karte gespeichert",
@@ -43,7 +43,7 @@
     "animal": "Tiergeschichte"
   },
   "share": {
-    "text": "Probiere diese private fiktive Geschichte mit sechs Szenen."
+    "text": "Wer wärst du in einem früheren Leben gewesen? Sechs Entscheidungen schreiben deine Geschichte."
   },
   "eras": {
     "egypt": {

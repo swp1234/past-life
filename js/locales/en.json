@@ -29,7 +29,7 @@
     "boundaryTitle": "Keep the result in context",
     "boundary": "The role describes only your choices in this activity. It is not evidence about identity, memory or history.",
     "retry": "Travel again",
-    "share": "Share the activity",
+    "share": "Send the test to friends",
     "copied": "Link copied",
     "save": "Save the story card",
     "saved": "Card saved",
@@ -43,7 +43,7 @@
     "animal": "Animal Story"
   },
   "share": {
-    "text": "Try this private six-scene fictional story activity."
+    "text": "If you had a past life, who were you? Six choices write your story."
   },
   "eras": {
     "egypt": {
